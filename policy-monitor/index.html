@@ -663,18 +663,35 @@ body {
     /* 区块与标题收窄 */
     .ad-ranking-section { padding: 12px; }
     .ad-ranking-title { font-size: 0.875rem; line-height: 1.55; }
-    .ad-ranking-title small { display: block; margin-top: 4px; font-size: 0.6875rem; line-height: 1.6; }
+    .ad-ranking-title small {
+        display: block;
+        margin-top: 6px;
+        padding-top: 6px;
+        border-top: 1px dashed var(--border);
+        font-size: 0.6875rem;
+        line-height: 1.65;
+        color: var(--text-secondary);
+    }
 
-    /* 双 tab 变分段控件 */
+    /* 双 tab 变分段控件（badge 换到第二行，避免中文被拆字） */
     .ranking-tabs { gap: 6px; }
     .ranking-tab {
         flex: 1;
+        flex-wrap: wrap;
         justify-content: center;
-        padding: 9px 10px;
-        font-size: 0.8125rem;
+        row-gap: 2px;
+        padding: 8px 8px;
+        font-size: 0.75rem;
         gap: 4px;
+        white-space: nowrap;
     }
-    .ranking-tab .tab-badge { font-size: 0.625rem; padding: 1px 5px; }
+    .ranking-tab .tab-badge {
+        flex-basis: 100%;
+        text-align: center;
+        font-size: 0.625rem;
+        padding: 1px 5px;
+        margin-top: 1px;
+    }
 
     /* APP 概览卡片窄屏单列 */
     .app-grid { grid-template-columns: 1fr; }
