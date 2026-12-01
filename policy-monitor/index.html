@@ -26,7 +26,7 @@
 :root {
     --primary: #2563eb; --primary-dark: #1e3a8a; --primary-light: #bfdbfe; --primary-lighter: #eff6ff;
     --accent: #7c3aed; --accent-dark: #581c87; --accent-light: #c4b5fd; --accent-lighter: #f5f3ff;
-    --bg: #f8fafc; --bg-secondary: #f1f5f9; --card: #ffffff;
+    --bg: #f8fafc; --bg-secondary: #f1f5f9; --card: #ffffff; --text-primary: #0f172a;
     --text: #0f172a; --text-secondary: #64748b; --text-tertiary: #94a3b8;
     --border: #e2e8f0; --border-light: #f1f5f9;
     --danger: #dc2626; --danger-bg: #fef2f2; --danger-text: #991b1b;
@@ -555,8 +555,13 @@ body {
    - 依赖 .ranking-table--gp / .ranking-table--as 修饰类区分列数
    - 桌面端（>640px）完全不变，仍为表格
    ══════════════════════════════════════════════════════════════ */
+/* ============================================================
+   APP 排行榜 · 竖屏移动端适配（≤640px）
+   策略：表格 → 卡片流。排名徽章绝对定位，APP 名独占一行，
+        其余指标以「标签 + 值」小块流式排布，不再逐字换行。
+   ============================================================ */
 @media (max-width: 640px) {
-    /* 外层不再横滚，改为纵向卡片流 */
+    /* 外层不再横滚 */
     .ranking-table-wrapper { overflow-x: visible; margin-bottom: 8px; }
 
     .ranking-table {
@@ -564,60 +569,48 @@ body {
         width: 100%;
         min-width: 0;
         font-size: 0.8125rem;
+        border-collapse: separate;
     }
     .ranking-table thead { display: none; }
     .ranking-table tbody { display: block; }
 
+    /* 单条 → 卡片 */
     .ranking-table tr {
-        display: grid;
-        align-items: center;
-        gap: 7px 10px;
-        padding: 12px 14px;
+        position: relative;
+        display: block;
+        padding: 12px 14px 11px 50px;
         margin-bottom: 10px;
         border: 1px solid var(--border);
         border-radius: var(--radius-md);
         background: var(--card);
         box-shadow: var(--shadow-xs);
     }
-    .ranking-table--gp tr {
-        grid-template-columns: auto 1fr;
-        grid-template-areas:
-            "rank name"
-            "dl   act"
-            "trend trend"
-            "co   co"
-            "store store";
-    }
-    .ranking-table--as tr {
-        grid-template-columns: auto 1fr;
-        grid-template-areas:
-            "rank name"
-            "act  act"
-            "trend trend"
-            "co   co"
-            "store store";
-    }
-
     .ranking-table tr:hover td { background: transparent; }
 
     .ranking-table td {
-        display: block;
+        display: inline-block;
+        vertical-align: middle;
         padding: 0;
+        margin: 0 12px 5px 0;
         border: none;
         font-size: 0.75rem;
         line-height: 1.5;
+        white-space: normal;
     }
+    .ranking-table td:last-child { margin-right: 0; }
 
-    /* 排名徽章 */
+    /* 排名徽章：固定在卡片左上 */
     .ranking-table td:nth-child(1) {
-        grid-area: rank;
-        width: auto;
-        min-width: 26px;
-        height: 26px;
-        padding: 0 7px;
+        position: absolute;
+        left: 12px;
+        top: 12px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
+        min-width: 26px;
+        height: 26px;
+        padding: 0 7px;
+        margin: 0;
         border-radius: 8px;
         background: rgba(124, 58, 237, 0.1);
         color: #7c3aed;
@@ -629,51 +622,48 @@ body {
     .ranking-table td.rank-cell.top2 { background: #fed7aa; color: #9a3412; }
     .ranking-table td.rank-cell.top3 { background: #ffedd5; color: #c2410c; }
 
-    /* APP 名称 */
+    /* APP 名称：独占一行 */
     .ranking-table td:nth-child(2) {
-        grid-area: name;
+        display: block;
+        width: 100%;
+        margin: 0 0 7px 0;
         font-size: 0.9375rem;
         font-weight: 600;
         line-height: 1.35;
-        color: var(--text-primary);
+        color: var(--text);
         word-break: break-word;
     }
 
-    /* 各列前置标签（灰色小字，不继承趋势列的红/绿） */
+    /* 商店排名：独占一行，收尾 */
+    .ranking-table td:last-child {
+        display: block;
+        width: 100%;
+        margin: 3px 0 0 0;
+    }
+
+    /* 指标前置标签（灰色小字，不继承趋势列红绿） */
     .ranking-table td::before {
         color: var(--text-tertiary);
         font-weight: 400;
         font-size: 0.6875rem;
     }
-    .ranking-table--gp td:nth-child(3) { grid-area: dl; }
-    .ranking-table--gp td:nth-child(4) { grid-area: act; }
-    .ranking-table--gp td:nth-child(5) { grid-area: trend; }
-    .ranking-table--gp td:nth-child(6) { grid-area: co; }
-    .ranking-table--gp td:nth-child(7) { grid-area: store; }
     .ranking-table--gp td:nth-child(3)::before { content: "月下载 "; }
     .ranking-table--gp td:nth-child(4)::before { content: "投放 "; }
     .ranking-table--gp td:nth-child(5)::before { content: "7日趋势 "; }
     .ranking-table--gp td:nth-child(6)::before { content: "运营商 "; }
     .ranking-table--gp td:nth-child(7)::before { content: "商店 "; }
-
-    .ranking-table--as td:nth-child(3) { grid-area: act; }
-    .ranking-table--as td:nth-child(4) { grid-area: trend; }
-    .ranking-table--as td:nth-child(5) { grid-area: co; }
-    .ranking-table--as td:nth-child(6) { grid-area: store; }
     .ranking-table--as td:nth-child(3)::before { content: "投放 "; }
     .ranking-table--as td:nth-child(4)::before { content: "7日趋势 "; }
     .ranking-table--as td:nth-child(5)::before { content: "运营商 "; }
     .ranking-table--as td:nth-child(6)::before { content: "商店 "; }
 
-    /* 趋势 / 运营商 / 商店排名占满整行 */
-    .ranking-table td.trend-cell { padding-top: 2px; }
     .ranking-table .company-cell { max-width: none; }
-    .ranking-table .store-rank { font-size: 0.75rem; }
+    .ranking-table .store-rank { font-size: 0.75rem; line-height: 1.55; }
 
     /* 区块与标题收窄 */
     .ad-ranking-section { padding: 12px; }
     .ad-ranking-title { font-size: 0.875rem; line-height: 1.55; }
-    .ad-ranking-title small { font-size: 0.6875rem; line-height: 1.6; }
+    .ad-ranking-title small { display: block; margin-top: 4px; font-size: 0.6875rem; line-height: 1.6; }
 
     /* 双 tab 变分段控件 */
     .ranking-tabs { gap: 6px; }
@@ -686,9 +676,10 @@ body {
     }
     .ranking-tab .tab-badge { font-size: 0.625rem; padding: 1px 5px; }
 
-    /* APP 概览卡片在窄屏单列 */
+    /* APP 概览卡片窄屏单列 */
     .app-grid { grid-template-columns: 1fr; }
 }
+
 
 
     </style>
