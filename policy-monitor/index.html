@@ -204,6 +204,493 @@ body {
 @media (max-width: 380px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } .stat-card .number { font-size: 1.125rem; } }
 @media (min-width: 768px) { .bottom-nav { max-width: 430px; left: 50%; transform: translateX(-50%); } }
 
+/* ══════════════════════════════════════════════════════════════
+   APP 监控模块样式补齐（2026-12-01）
+   背景：rebuild_page.py 的 CLEAN_CSS 与源文件 <style> 分叉，
+   产物丢失了 APP 模块全部组件样式（排行榜表格裸奔）。
+   本块从源文件搬运仍在使用的组件样式，不引入已删除组件
+   （fab / feedback / kbd-modal）的死 CSS。
+   ══════════════════════════════════════════════════════════════ */
+
+/* ── View Toggle ── */
+.view-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+/* ── Collapsible Sections（APP tab） ── */
+.collapsible-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    padding: 2px 0;
+    flex: 1;
+}
+.collapsible-toggle {
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2px 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.collapsible-toggle:hover { border-color: #ea580c; color: #ea580c; }
+
+/* ── 补充 tag ── */
+.tag-status-active { background: var(--success-bg); color: var(--success-text); }
+.tag-new { background: var(--danger); color: #fff; font-weight: 700; }
+.tag-verified { background: var(--success-bg); color: var(--success-text); font-weight: 600; }
+.tag-app-type-complaint { background: #fef2f2; color: #991b1b; font-weight: 600; }
+.tag-app-type-social { background: #e0e7ff; color: #3730a3; font-weight: 600; }
+.tag-app-type-regulatory { background: #fff7ed; color: #9a3412; font-weight: 600; }
+.tag-app-type-regulation { background: #fff7ed; color: #9a3412; font-weight: 600; }
+.tag-app-type-warning { background: #fef3c7; color: #92400e; font-weight: 600; }
+.tag-app-type-baseline { background: var(--bg-secondary); color: var(--text-secondary); }
+.tag-app-name { background: #ffedd5; color: #c2410c; font-weight: 600; }
+
+/* ── impact badge ── */
+.impact-badge { font-size: 0.6875rem; padding: 2px 8px; border-radius: 4px; }
+.impact-badge.severe { background: var(--danger-bg); color: var(--danger-text); font-weight: 600; }
+.impact-badge.moderate { background: var(--warning-bg); color: var(--warning-text); font-weight: 600; }
+.impact-badge.mild { background: var(--success-bg); color: var(--success-text); }
+
+/* ── stat card 变体 ── */
+.stat-card.accent .number { color: var(--accent); }
+.stat-card.warn-orange { background: #fff7ed; }
+.stat-card.warn-orange .number { color: #ea580c; }
+.stat-card.warn-orange .label { color: #9a3412; }
+
+/* ── APP Overview ── */
+.app-overview {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin-bottom: 16px;
+}
+.app-overview-title {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: #9a3412;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.app-overview-title small {
+    font-weight: 400;
+    color: var(--text-tertiary);
+    font-size: 0.75rem;
+}
+.app-card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+.app-rank {
+    width: 24px; height: 24px;
+    border-radius: 6px;
+    background: #fff7ed;
+    color: #9a3412;
+    font-weight: 700;
+    font-size: 0.8125rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+}
+.app-rank.top1 { background: #fde68a; color: #92400e; }
+.app-rank.top2 { background: #fed7aa; color: #9a3412; }
+.app-rank.top3 { background: #ffedd5; color: #c2410c; }
+.app-meta {
+    font-size: 0.6875rem;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+.app-meta b { font-weight: 600; color: var(--text); }
+.app-stats {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    flex-wrap: wrap;
+}
+.app-stat-num {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #ea580c;
+    font-variant-numeric: tabular-nums;
+}
+.app-stat-delta {
+    font-size: 0.6875rem;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+.app-stat-delta.up { background: var(--success-bg); color: var(--success-text); }
+.app-stat-delta.down { background: var(--danger-bg); color: var(--danger-text); }
+.app-stat-delta.flat { background: var(--bg-secondary); color: var(--text-secondary); }
+.app-fee {
+    font-size: 0.6875rem;
+    color: var(--text-tertiary);
+    margin-top: 6px;
+    line-height: 1.5;
+    border-top: 1px dashed var(--border);
+    padding-top: 6px;
+}
+.app-fee b { color: var(--text-secondary); font-weight: 600; }
+.app-pulse {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--danger);
+    display: inline-block;
+    animation: appPulse 1.6s infinite;
+}
+@keyframes appPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(1.25); }
+}
+.app-expansion-list {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+.app-expansion-list b { color: #9a3412; }
+.app-expansion-list ul { margin: 8px 0 0; padding-left: 18px; }
+.app-expansion-list li { margin-bottom: 4px; }
+
+/* ── Jump to Ranking Shortcut ── */
+.jump-to-ranking {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    margin-bottom: 16px;
+    background: linear-gradient(135deg, rgba(124,58,237,0.08), rgba(124,58,237,0.15));
+    border: 1px solid rgba(124,58,237,0.25);
+    border-radius: var(--radius-md, 10px);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+}
+.jump-to-ranking:hover {
+    background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(124,58,237,0.22));
+    border-color: rgba(124,58,237,0.4);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(124,58,237,0.15);
+}
+.jump-to-ranking:active { transform: scale(0.98); }
+.jump-to-ranking .jump-icon { font-size: 1.25rem; }
+.jump-to-ranking .jump-text { font-size: 0.8125rem; font-weight: 600; color: #7c3aed; }
+.jump-to-ranking .jump-hint {
+    margin-left: auto;
+    font-size: 0.6875rem;
+    color: var(--text-tertiary, #9ca3af);
+    opacity: 0.8;
+}
+
+/* ── Ad Ranking Table ── */
+.ad-ranking-section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin-bottom: 16px;
+}
+.ad-ranking-title {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: #7c3aed;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.ad-ranking-title small {
+    font-weight: 400;
+    color: var(--text-tertiary);
+    font-size: 0.75rem;
+}
+.ranking-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 12px;
+}
+.ranking-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8125rem;
+    min-width: 600px;
+}
+.ranking-table th {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 2px solid var(--border);
+    white-space: nowrap;
+    font-size: 0.75rem;
+}
+.ranking-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+.ranking-table tr:hover td { background: var(--bg-secondary); }
+.ranking-table .rank-cell {
+    font-weight: 700;
+    color: #7c3aed;
+    font-variant-numeric: tabular-nums;
+    width: 40px;
+}
+.ranking-table .rank-cell.top1 { color: #dc2626; }
+.ranking-table .rank-cell.top2 { color: #ea580c; }
+.ranking-table .rank-cell.top3 { color: #d97706; }
+.ranking-table .app-name-cell { font-weight: 600; color: var(--text-primary); }
+.ranking-table .company-cell { font-size: 0.75rem; color: var(--text-tertiary); max-width: 150px; }
+.ranking-table .store-rank { font-weight: 600; color: #059669; font-variant-numeric: tabular-nums; }
+.ranking-table .download-cell { font-weight: 600; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.ad-activity-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.6875rem;
+    font-weight: 600;
+}
+.ad-activity-badge.high { background: #fef2f2; color: #dc2626; }
+.ad-activity-badge.medium { background: #fff7ed; color: #ea580c; }
+.ad-activity-badge.low { background: #f0fdf4; color: #16a34a; }
+.trend-cell { font-size: 0.75rem; font-weight: 600; }
+.trend-cell.up { color: #dc2626; }
+.trend-cell.down { color: #16a34a; }
+.trend-cell.stable { color: var(--text-tertiary); }
+.ad-alert-box {
+    background: #fef3c7;
+    border: 1px solid #fbbf24;
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+    font-size: 0.8125rem;
+    color: #92400e;
+    line-height: 1.6;
+}
+.ad-alert-box b { color: #78350f; }
+.ad-alert-box ul { margin: 8px 0 0; padding-left: 18px; }
+.ad-alert-box li { margin-bottom: 4px; }
+
+/* ── Ranking Store Tabs ── */
+.ranking-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0;
+}
+.ranking-tab {
+    padding: 10px 20px;
+    border: none;
+    background: transparent;
+    color: var(--text-tertiary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.ranking-tab:hover { color: var(--text-primary); background: var(--bg-secondary); }
+.ranking-tab.active { color: #7c3aed; border-bottom-color: #7c3aed; }
+.ranking-tab .tab-badge {
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 10px;
+    background: var(--bg-secondary);
+    color: var(--text-tertiary);
+}
+.ranking-tab.active .tab-badge { background: rgba(124,58,237,0.1); color: #7c3aed; }
+.nonbank-tag {
+    display: inline-block;
+    font-size: 0.6rem;
+    padding: 1px 5px;
+    border-radius: 6px;
+    background: rgba(124,58,237,0.12);
+    color: #7c3aed;
+    font-weight: 600;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+
+/* ══════════════════════════════════════════════════════════════
+   竞品排行榜 · 竖屏手机适配（≤640px）
+   2026-12-01
+   设计：7 列（GP）/ 6 列（AS）表格在 ≤640px 转为卡片列表。
+   - thead 隐藏，列名用 ::before 前置，信息零丢失
+   - 卡片结构：排名+名称 → 下载/投放 → 趋势 → 运营商 → 商店排名
+   - 依赖 .ranking-table--gp / .ranking-table--as 修饰类区分列数
+   - 桌面端（>640px）完全不变，仍为表格
+   ══════════════════════════════════════════════════════════════ */
+@media (max-width: 640px) {
+    /* 外层不再横滚，改为纵向卡片流 */
+    .ranking-table-wrapper { overflow-x: visible; margin-bottom: 8px; }
+
+    .ranking-table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        font-size: 0.8125rem;
+    }
+    .ranking-table thead { display: none; }
+    .ranking-table tbody { display: block; }
+
+    .ranking-table tr {
+        display: grid;
+        align-items: center;
+        gap: 7px 10px;
+        padding: 12px 14px;
+        margin-bottom: 10px;
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        background: var(--card);
+        box-shadow: var(--shadow-xs);
+    }
+    .ranking-table--gp tr {
+        grid-template-columns: auto 1fr;
+        grid-template-areas:
+            "rank name"
+            "dl   act"
+            "trend trend"
+            "co   co"
+            "store store";
+    }
+    .ranking-table--as tr {
+        grid-template-columns: auto 1fr;
+        grid-template-areas:
+            "rank name"
+            "act  act"
+            "trend trend"
+            "co   co"
+            "store store";
+    }
+
+    .ranking-table tr:hover td { background: transparent; }
+
+    .ranking-table td {
+        display: block;
+        padding: 0;
+        border: none;
+        font-size: 0.75rem;
+        line-height: 1.5;
+    }
+
+    /* 排名徽章 */
+    .ranking-table td:nth-child(1) {
+        grid-area: rank;
+        width: auto;
+        min-width: 26px;
+        height: 26px;
+        padding: 0 7px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        background: rgba(124, 58, 237, 0.1);
+        color: #7c3aed;
+        font-size: 0.8125rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+    }
+    .ranking-table td.rank-cell.top1 { background: #fde68a; color: #92400e; }
+    .ranking-table td.rank-cell.top2 { background: #fed7aa; color: #9a3412; }
+    .ranking-table td.rank-cell.top3 { background: #ffedd5; color: #c2410c; }
+
+    /* APP 名称 */
+    .ranking-table td:nth-child(2) {
+        grid-area: name;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        line-height: 1.35;
+        color: var(--text-primary);
+        word-break: break-word;
+    }
+
+    /* 各列前置标签（灰色小字，不继承趋势列的红/绿） */
+    .ranking-table td::before {
+        color: var(--text-tertiary);
+        font-weight: 400;
+        font-size: 0.6875rem;
+    }
+    .ranking-table--gp td:nth-child(3) { grid-area: dl; }
+    .ranking-table--gp td:nth-child(4) { grid-area: act; }
+    .ranking-table--gp td:nth-child(5) { grid-area: trend; }
+    .ranking-table--gp td:nth-child(6) { grid-area: co; }
+    .ranking-table--gp td:nth-child(7) { grid-area: store; }
+    .ranking-table--gp td:nth-child(3)::before { content: "月下载 "; }
+    .ranking-table--gp td:nth-child(4)::before { content: "投放 "; }
+    .ranking-table--gp td:nth-child(5)::before { content: "7日趋势 "; }
+    .ranking-table--gp td:nth-child(6)::before { content: "运营商 "; }
+    .ranking-table--gp td:nth-child(7)::before { content: "商店 "; }
+
+    .ranking-table--as td:nth-child(3) { grid-area: act; }
+    .ranking-table--as td:nth-child(4) { grid-area: trend; }
+    .ranking-table--as td:nth-child(5) { grid-area: co; }
+    .ranking-table--as td:nth-child(6) { grid-area: store; }
+    .ranking-table--as td:nth-child(3)::before { content: "投放 "; }
+    .ranking-table--as td:nth-child(4)::before { content: "7日趋势 "; }
+    .ranking-table--as td:nth-child(5)::before { content: "运营商 "; }
+    .ranking-table--as td:nth-child(6)::before { content: "商店 "; }
+
+    /* 趋势 / 运营商 / 商店排名占满整行 */
+    .ranking-table td.trend-cell { padding-top: 2px; }
+    .ranking-table .company-cell { max-width: none; }
+    .ranking-table .store-rank { font-size: 0.75rem; }
+
+    /* 区块与标题收窄 */
+    .ad-ranking-section { padding: 12px; }
+    .ad-ranking-title { font-size: 0.875rem; line-height: 1.55; }
+    .ad-ranking-title small { font-size: 0.6875rem; line-height: 1.6; }
+
+    /* 双 tab 变分段控件 */
+    .ranking-tabs { gap: 6px; }
+    .ranking-tab {
+        flex: 1;
+        justify-content: center;
+        padding: 9px 10px;
+        font-size: 0.8125rem;
+        gap: 4px;
+    }
+    .ranking-tab .tab-badge { font-size: 0.625rem; padding: 1px 5px; }
+
+    /* APP 概览卡片在窄屏单列 */
+    .app-grid { grid-template-columns: 1fr; }
+}
+
+
     </style>
 </head>
 <body>
@@ -6120,7 +6607,7 @@ body {
 
             <div class="ranking-panel active" id="panel-gp">
                 <div class="ranking-table-wrapper">
-                    <table class="ranking-table">
+                    <table class="ranking-table ranking-table--gp">
                         <thead>
                             <tr>
                                 <th>非银#</th>
@@ -6259,7 +6746,7 @@ body {
 
             <div class="ranking-panel" id="panel-as">
                 <div class="ranking-table-wrapper">
-                    <table class="ranking-table">
+                    <table class="ranking-table ranking-table--as">
                         <thead>
                             <tr>
                                 <th>非银#</th>
