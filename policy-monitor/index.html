@@ -50,6 +50,17 @@ body {
     -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
 }
 
+/* ── 横向溢出兜底（2026-12-17）：移动端整页被撑宽 / 右侧留白可横向拖动 ── */
+html { overflow-x: hidden; }
+body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
+.module-nav, .module-panel, .header, .container, .tabs, .stats-grid,
+.filters, .filters-body, .timeline, .ranking-table-wrapper, .ad-ranking-section,
+.app-grid, .stats-row { max-width: 100%; }
+.policy-item, .policy-title, .policy-desc, .policy-source, .highlight-item,
+.highlight-title, .highlight-desc, .card, .card-title, .card-desc, .card-source,
+.app-card, .stat-card, .month-title { overflow-wrap: break-word; word-break: break-word; }
+.policy-item a, .card a, .highlight-item a, .card-source a { overflow-wrap: anywhere; word-break: break-all; }
+
 /* Module Nav */
 .module-nav { display: flex; gap: 0; background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow-sm); padding-top: var(--safe-top); }
 .module-tab { flex: 1; text-align: center; padding: 14px 12px; font-size: 0.8125rem; font-weight: 600; cursor: pointer; color: var(--text-secondary); border-bottom: 3px solid transparent; transition: var(--t); background: transparent; border-top: none; border-left: none; border-right: none; min-height: 48px; display: flex; align-items: center; justify-content: center; user-select: none; }
@@ -814,7 +825,7 @@ body {
         </div>
         <div class="timeline thai-timeline">
             <!-- THAI DATA — kept in an IE-compatible structure -->
-                        <div class="month-section" data-month="2026-12"><div class="month-title">2026年12月 (N 条)</div>
+                        <div class="month-section" data-month="2026-12"><div class="month-title">2026年12月 (19 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Legal 500 - Buy Now, Pay Later（12/10，BoT 草案梳理：单设牌照、60 天申请窗口、20,000 铢额度、6 个月期限、20% 有效年化、禁提现、1 年内入 NCB、目标 2027-01-01 生效）", "url": "https://www.legal500.com/intelligence/thailand/corporate-commercial-law/buy-now-pay-later"}, {"label": "Thai News - BoT Seeks Broader Powers Over Non-Bank Finance（12/11，BNPL 规则 12-18 前定稿、2027-01-01 生效、全面监管约 2027-05；约 700 家租购机构 2027-01-13 划转 BoT）", "url": "https://thai.news/news/economy/bot-seeks-broader-powers-over-non-banks"}, {"label": "Thai Times - Bank of Thailand Unveils Eleven-Point Regulatory Overhaul（12/12，行长 Vitai：2027-01-01 起 BNPL 牌照＋20% 年化上限＋6 个月期限，3,000+ 非银与车租购纳入央行监管）", "url": "https://thaitimes.com/bank-of-thailand-unveils-eleven-point-regulatory-overhaul-to-curb-household-debt-and-expand-small-business-credit"}, {"label": "GMT EIGHT - Thailand plans BNPL rules（12/15，引 BoT 公告：须持牌、额度 20,000 铢；该稿称年化上限 15%，与其余源 20% 冲突）", "url": "https://gmt8press.com/flash/detail/1561948"}, {"label": "TNN Thailand - คนไทยชอบผ่อน แห่ใช้ BNPL พุ่ง เตรียมจำกัดการใช้（12/16 08:00，BNPL 余额同比 +118%、突破 480 亿泰铢（48,000 ล้านบาท）；SCB EIC：使用率 39%→44%、43% 曾为 ≤500 铢商品分期、逾期 13%→15%）", "url": "https://www.tnnthailand.com/wealth/investment/255085/"}]'' data-region='泰国' data-categories='国家监管,信贷环境' data-business='BNPL,Consumer Loan' data-urgency='高' data-status='拟议' data-verified='verified' data-date='2026-12-16'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-high">紧急-高</span><span class="tag tag-region">🇹🇭 泰国</span><span class="tag tag-category">国家监管</span><span class="tag tag-category">信贷环境</span><span class="tag tag-status-proposed">拟议</span><span class="tag tag-verified">✅ 5源</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：Legal 500（12/10）、Thai News（12/11）、Thai Times（12/12）、GMT EIGHT（12/15）、TNN Thailand（12/16 08:00 引 SCB EIC 2026 调查）；BoT 公报正式文本未直读</div>
@@ -934,6 +945,7 @@ body {
   <div class="policy-date">2026-12-04</div>
   <div class="policy-desc"><b>①机制</b>——副总理兼财长 <b>Ekniti Nitithanprapas</b> 12/02 在财政部主持「ARI CARE, SFIs SHARE: MOF Transformation」启动会，财政部＋国有金融机构协会＋各 SFI＋<b>Ari Asset Management（ARI-AMC）</b>签署合作备忘录：由 ARI-AMC 受让并管理国有专业金融机构（SFI，含 4 家国有银行）的零售不良债权。第一阶段为财政部＋BoT＋商业银行经 <b>SAM</b> 的「ปิดหนี้ไว ไปต่อได้」（12-03 已收录），本条为<b>第二阶段的承接主体与规则</b>。<br><b>②准入条件</b>——单户债务余额 <b>&lt;10 万铢</b>、且在<b>措施前已成 NPL</b>；回溯截止日各源不一致：Thairath/Thaipost/TNN 均写 <b>2024-09-30（2567）</b>，Thairath Money 写 2025-09-30（2568），按多数源取 <b>2024-09-30 并标待核</b>；须参加 ARI-AMC 培训并完成债务重组，以抑制「故意停付等入项目」的道德风险。<br><b>③减免阶梯</b>——第 1 年本金减免上限 <b>50%</b>、第 2 年 <b>40%</b>、第 3 年 <b>30%</b>（按年递减上限）；不准备一次性结清者，另有停息、降本金、延长分期三类替代安排。<br><b>④征信修复</b>——财政部与<b>国家征信公司（NCB）</b>合作设计「新债务记录」机制：按约定还款结清后可修复信用记录，重新进入正规金融体系。</div>
   <div class="policy-meta"><div class="footer-note">📌 <b>4 源</b>（Thairath 12/02／Thaipost 12/03／TNN 12/03／Thairath Money 12/03），机制、20 万户、10 万铢门槛、50/40/30 阶梯四源一致；<b>回溯截止日口径冲突</b>（2024-09-30 vs 2025-09-30）已按多数源取值并标待核；「4 家国有银行」仅 Thairath Money 明确，标待核。 <b>跨模块查重</b>：与 12-03「SAM 换帅＋NPL 1.35 万亿」条目为<b>同一纾困链条的不同阶段与不同承接主体</b>（阶段一＝SAM/商业银行，阶段二＝ARI-AMC/SFI），不重复；本条为新增主体与新增减免规则。 <b>信号级别</b>：国有渠道坏账出表＋征信修复，直接影响 SFI 客群回流节奏与非银竞争格局。</div>
+  </div>
   <div class="policy-tags"><span class="tag tag-impact">影响：20 万户 SFI 零售 NPL 出表 · 首年减本上限 50% · &lt;10 万铢门槛 · NCB 征信修复通道</span><span class="tag tag-region">🇹🇭 泰国</span></div>
 </div>
 <div class="policy-item" data-source-links='[{"label": "กระทรวงการคลัง（财政部官网）- แถลงข่าวผลการประชุมคณะอนุกรรมการเชื่อมโยงข้อมูลทางการเงิน ครั้งที่ 3/2569（12/03 16:10，官方新闻稿）", "url": "https://www.mof.go.th/news/119885/"}, {"label": "Thansettakij - เอกนิติ เร่งปราบเงินเทา เคาะ 4 เรื่อง ยกเครื่อง KYC สู่ศูนย์กลางการเงินโลก（12/03 16:06，4 项决议＋KYC 对标）", "url": "https://www.thansettakij.com/economy/675212"}, {"label": "Prachachat - เอกนิติ สั่งสรรพากรทำระบบตรวจสอบธุรกิจต้องสงสัย（12/03 17:15，国家报案系统 1 个月/警方联通 3 个月）", "url": "https://www.prachachat.net/economic/news-2106552"}, {"label": "TNN Thailand - คลังงัด 4 มาตรการปราบเงินเทา เชื่อมข้อมูลแบงก์ สกัดบัญชีม้า（12/03 18:01）", "url": "https://www.tnnthailand.com/wealth/254065/"}]' data-date='2026-12-04' data-urgency='medium' data-category='反洗钱' data-region='TH'>
@@ -943,6 +955,7 @@ body {
   <div class="policy-date">2026-12-04</div>
   <div class="policy-desc"><b>①ส่องไฟ（照亮资金链）</b>——经 <b>Data Exchange Bureau</b> 打通各部门账户与交易数据，还原完整资金路径、识别异常账户行为与「灰色资本」；<br><b>②แจ้งง่าย（统一报案）</b>——由数字经济社会部（DE）在 <b>1 个月内</b>建成国家级集中受理系统（Case Management），解决多部门重复报案；与警方系统对接 <b>3 个月内</b>完成；<br><b>③สกัดไว（快速冻结）</b>——经<b>泰国银行公会</b>联通各行系统，实现可疑/骡子账户（บัญชีม้า）跨行快速止付冻结；国家警察总署牵头于 <b>2027Q1 前</b>完成系统联通（Thansettakij 表述为「3 个月内」，两源口径差异已标）；<br><b>④เข้าใจความเสี่ยง（前置风控）</b>——建 <b>Risk Profiling</b>：接入税务局、SEC、银行等数据，在交易发生前评估风险；并设「黄旗（ธงเหลือง）」预警信号，自动转送税务局启动税务稽查；<br><b>⑤KYC/CDD 升级</b>——把客户身份识别与尽职调查标准提升至<b>国际金融中心（新加坡、香港）水平</b>。</div>
   <div class="policy-meta"><div class="footer-note">📌 <b>4 源</b>（财政部官网 12/03／Thansettakij 12/03／Prachachat 12/03／TNN 12/03 与 12/04），4 项决议与 KYC 对标四源一致；「跨行冻结完成时点」存在 2027Q1 vs 3 个月内两种表述，已标注。 <b>跨模块查重</b>：10-08 条已录「BoT 筹备 Data Exchange Bureau＋SME Credit Portal、12 月上线」（<b>基础设施层</b>），本条是 12/03 小组委员会对「数据怎么用」的 <b>4 项执行决议＋时间表＋KYC 升级</b>（<b>推进层</b>），不重复。 <b>对业务的影响</b>：开户/放款 KYC 材料与可疑交易上报链路将收紧，跨行止付能力上线后骡子账户套利窗口收窄。</div>
+  </div>
   <div class="policy-tags"><span class="tag tag-impact">影响：统一报案系统 1 个月 · 跨行冻结 2027Q1 · KYC 对标新港 · 黄旗直通税务稽查</span><span class="tag tag-region">🇹🇭 泰国</span></div>
 </div>
 <div class="policy-item" data-source-links='[{"label": "Baker McKenzie - Thailand: BOT updates BNPL and car/motorcycle leasing rules（12/03，BNPL 上限由拟议 15% 上调至 20%、60 天牌照申请、1 年内加入 NCB、租购听证至 12/24）", "url": "https://www.bakermckenzie.com/en/insight/publications/2026/12/thailand-bot-updates-bnpl-and-car-motorcycle-leasing-rules"}, {"label": "Kapook Money - สินเชื่อ BNPL 2569（12/03 11:42，20%/年上限、单笔≤2万铢、最长 6 个月、年龄≥20 岁）", "url": "https://money.kapook.com/view/266789"}, {"label": "TNN Thailand - ธปท. ประกาศหลักเกณฑ์ BNPL（12/02 09:44，2027-01-01 生效、须评估偿债能力）", "url": "https://www.tnnthailand.com/news/economy/196778/"}]' data-region='泰国' data-categories='国家监管,BNPL,牌照政策,消费者保护,汽车金融' data-business='BNPL,Digital Lending,Hire Purchase,Auto Loan' data-date='2026-12-03'>
@@ -991,7 +1004,7 @@ body {
   <div class="policy-tags"><span class="tag tag-impact">影响：车照抵押 25% 或降 · 卡债转 5 年 <10% · 征信 8→6 年 · 100 万 DR 解除</span><span class="tag tag-region">🇹🇭 泰国</span></div>
 </div>
 </div>
-<div class="month-section" data-month="2026-11"><div class="month-title">2026年11月 (N 条)</div>
+<div class="month-section" data-month="2026-11"><div class="month-title">2026年11月 (45 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Thai Enquirer - News Summary November 30, 2026：Central Bank to Curb Buy Now Pay Later from Jan 1（11/30，含 11 项措施与 BNPL 参数）", "url": "https://www.thaienquirer.com/76567/thai-enquirer-news-summary-november-30-2026/"}, {"label": "Briefs.co - Thailand Plans Lower Loan-rate Caps and Tighter Checks on Non-bank Lenders（11/29 23:20，20% 取代 25%、120 天过渡）", "url": "https://www.briefs.co/news/thailand-plans-lower-loan-rate-caps-and-tighter-checks-on-no/"}, {"label": "AInvest - Thai Central Bank Seeks to Cut Loan Rate Caps to Alleviate Debt Burden（11/29 18:41 ET，行长原话与利率分层）", "url": "https://www.ainvest.com/news/thai-central-bank-seeks-cut-loan-rate-caps-alleviate-debt-burden-2611/"}, {"label": "新浪财经 - 泰国央行行长：泰铢贬值并非主要担忧（11/29 08:23，琅勃拉邦媒体会现场）", "url": "https://cj.sina.com.cn/articles/view/5952915705/162d248f906703uahl?froms=ttmp"}]' data-region='泰国' data-categories='国家监管,BNPL,利率上限,牌照政策' data-business='BNPL,Digital Lending,Consumer Finance,Payment' data-urgency='高' data-status='已确认待实施' data-verified='verified' data-date='2026-11-28'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-high">紧急-高</span><span class="tag tag-region">🇹🇭 泰国</span><span class="tag tag-category">国家监管</span><span class="tag tag-category">BNPL</span><span class="tag tag-category">利率上限</span><span class="tag tag-category">牌照政策</span><span class="tag tag-status-confirmed">已确认待实施</span><span class="tag tag-verified">✓ 已验证</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：Thai Enquirer（11/30 摘要，11 项措施与 BNPL 参数）／Briefs.co（11/29 23:20，20% 上限与 120 天过渡）／AInvest（11/29 18:41 ET，行长原话＋利率分层）／新浪财经（11/29 08:23，琅勃拉邦年度媒体会现场）；BoT 官网公告原文未直读（bot.or.th 英文页属已知不可用接口）</div>
@@ -1422,7 +1435,7 @@ body {
   <div class="policy-date">2026-11-01</div>
   <div class="policy-desc">泰国财政部(FPO)发言人Krisada Chinnavicharana(11/1)发布警示：近期出现不法分子<b>冒充"已获财政部授权"经营受监管小额信贷(Nano-Finance)</b>，除向散户提供<b>高于法定上限的贷款利率</b>外，还以<b>吸收公众存款/非法集资</b>方式吸储。财政部明确：Nano-Finance业务<b>须经财政部长授权</b>方可经营，提醒公众核实资质勿轻信<b>对出海/持牌机构</b>：①Nano-Finance为泰国受监管牌照业务，"冒名无牌高息+非法吸储"是监管重点打击对象，正规持牌与灰产借名需严格区分；②与BoT持续清理无牌借贷APP同向，泰国小额信贷监管由"持牌核查"向"打击冒名+非法吸储"立体收口；③单源低置信，待财政官方口径补证。</div>
 </div>
-            <div class="month-section" data-month="2026-10"><div class="month-title">2026年10月 (24 条)</div>
+            </div><div class="month-section" data-month="2026-10"><div class="month-title">2026年10月 (33 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Prachachat - BoT一周年重构Non-Bank+换汇商整顿 (10/31)", "url": "https://www.prachachat.net/no1/news-2088743"}, {"label": "News1Live - BoT新设BNPL牌照/整顿Non-Bank约3,000家 (10/29)", "url": "https://news1live.com/detail/1793270839250"}, {"label": "Reuters via TheEdge - BOT governor 2027 priorities (10/29)", "url": "https://dev.theedgemalaysia.com/node/823789"}]' data-categories="国家监管,牌照政策,信贷环境" data-business="BNPL,Personal Loan,Nano Finance,Pico Loan" data-urgency="高" data-status="拟议" data-verified="verified" data-date="2026-10-31">
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-high">紧急-高</span><span class="tag tag-category">国家监管</span><span class="tag tag-category">牌照政策</span><span class="tag tag-category">信贷环境</span><span class="tag tag-status-proposed">拟议</span><span class="tag tag-verified">多源已验证</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：Prachachat (10/31) / News1Live (10/29) / Reuters-TheEdge (10/29)</div>
@@ -1812,7 +1825,7 @@ body {
     <span class="tag tag-date">📅 2026-10-02</span>
   </div>
 </div>
-            <div class="month-section" data-month="2026-09"><div class="month-title">2026年09月 (34 条)</div>
+            </div><div class="month-section" data-month="2026-09"><div class="month-title">2026年09月 (34 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Thai Times - BoT BNPL regulatory tightening age credit caps (9/29)", "url": "https://thaitimes.com/bank-of-thailand-moves-to-regulate-buy-now-pay-later-sector-amid-systemic-risk-concerns"}, {"label": "Asian Banking & Finance - Thailand BNPL oversight (10/1)", "url": "https://asianbankingandfinance.net/cards-payments"}, {"label": "Tech in Asia - Grab/Atome: BoT restrictive on digital bank licenses (10/1)", "url": "https://www.techinasia.com/grab-paid-15b-atome-building-lending"}]' data-categories='国家监管,信贷环境,BNPL' data-business='BNPL,Personal Loan' data-urgency='中' data-status='拟议' data-verified='verified' data-date='2026-10-01'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-medium">紧急-中</span><span class="tag tag-category">国家监管</span><span class="tag tag-category">信贷环境</span><span class="tag tag-category">BNPL</span><span class="tag tag-status-proposed">拟议</span><span class="tag tag-verified">✅ 3源交叉验证</span></div></div>
   <div class="policy-source">来源：Thai Times (9/29) / Asian Banking & Finance (10/1) / Tech in Asia (10/1)</div>
@@ -2301,7 +2314,7 @@ body {
             </div>
 
             </div>
-            <div class="month-section" data-month="2026-08"><div class="month-title">2026年08月 (12 条)</div>
+            <div class="month-section" data-month="2026-08"><div class="month-title">2026年08月 (10 条)</div>
             <div class="policy-item" data-source-links='[{"label": "Thai Times - You Fight We Help debt relief extension (8/30)", "url": "https://thaitimes.com/thailand-extends-you-fight-we-help-debt-relief-scheme-for-small-non-bank-debtors"}, {"label": "Thai Times - Resolves 50,000 high-interest loan cases (8/24)", "url": "https://thaitimes.com/thailand-resolves-over-50-000-high-interest-loan-cases-worth-1-8-billion-baht"}, {"label": "Fiscal Policy Office (Pico Finance 1,148 operators)", "url": "https://www.fpo.go.th/"}]' data-categories="消费者保护,信贷环境,债务纾困" data-business="Personal Loan,Pico Loan" data-urgency="高" data-status="已实施" data-verified="verified" data-date="2026-08-30">
               <div class="policy-header"><div class="tags"><span class="tag tag-urgency-high">紧急-高</span><span class="tag tag-category">消费者保护</span><span class="tag tag-category">信贷环境</span><span class="tag tag-category">债务纾困</span><span class="tag tag-status-active">已实施</span><span class="tag tag-verified">✅ 3源交叉验证</span><span class="tag tag-new">NEW</span></div></div>
               <div class="policy-source">来源：Thai Times (8/30 + 8/24) / 财政部财政政策办公室(FPO) / 政府储蓄银行</div>
@@ -2546,11 +2559,6 @@ body {
 </div>
 
 <!-- ============================================================ -->
-</div>
-</div>
-</div>
-</div>
-
 
 <!-- module-global -->
 <div class="module-panel panel-global" id="module-global">
@@ -2669,7 +2677,7 @@ body {
         </div>
         <div class="timeline global-timeline">
             <!-- ===== 2026-10 ===== -->
-                        <div class="month-section" data-month="2026-12"><div class="month-title">2026年12月 (N 条)</div>
+                        <div class="month-section" data-month="2026-12"><div class="month-title">2026年12月 (51 条)</div>
 <div class="policy-item" data-source-links='[{"label": "SEC Philippines - SEC STOPS UNAUTHORIZED LENDING OPERATIONS OF INSTAPONDO（12/15 官方新闻稿，FinLenD 对 AGA RA Ltd. 下停止令）", "url": "https://www.sec.gov.ph/pr-2026/sec-stops-unauthorized-lending-operations-of-instapondo/"}, {"label": "Manila Bulletin - SEC cracks down on unauthorized lending app InstaPondo over 290% monthly interest rate（12/15 16:08，月有效利率 290.71%、逾期罚息 3%/日＋50 比索/日固定罚金≈月 90%+，违反 MC 14/2025 的 12%/月 EIR 与 5%/月罚息上限；未按 MC 20/2026 申报 OLP）", "url": "https://mb.com.ph/2026/12/15/sec-cracks-down-on-unauthorized-lending-app-instapondo-over-290-monthly-interest-rate"}]'' data-region='菲律宾' data-categories='执法处罚,国家监管' data-business='Online Lending' data-urgency='中' data-status='已实施' data-verified='verified' data-date='2026-12-15'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-medium">紧急-中</span><span class="tag tag-region">🇵🇭 菲律宾</span><span class="tag tag-category">执法处罚</span><span class="tag tag-category">国家监管</span><span class="tag tag-status-active">已实施</span><span class="tag tag-verified">✅ 2源</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：SEC 官方新闻稿（12/15）、Manila Bulletin（12/15 16:08）；CDO 全文未直读</div>
@@ -3054,6 +3062,7 @@ body {
   <div class="policy-date">2026-12-04</div>
   <div class="policy-desc"><b>①主张</b>——12/03 在国会大厦「国家与网贷之困」公开讨论会上，DPR 副议长（人民福利统筹）<b>Cucun Ahmad Syamsurijal</b>（PKB）称「已到更强硬表态的时候」：不止评估或规范，而是<b>停止整个 pinjol 行业运营</b>；理由为「挖坑填坑」式债务循环、家庭收入被抽干、购买力下滑、家庭冲突与心理压力，并强调「合法性不等于安全与有益」。<br><b>②官方稿口径冲突（需注意）</b>——E-Media DPR 同日两版英文稿表述不同：A 版为「要求全面停止」，B 版为「非法坚决取缔＋为<b>合法机构制定逐步退出路线图</b>，同步保护客户与处置存量债务」，并要求 OJK 全面评估行业社会成本。<b>两版均为 DPR 官方发布，孰为最终口径待核</b>。<br><b>③PKB 派系五步</b>——Komisi VII 副主席 <b>Chusnunia Chalim</b> 提：监督评估、联合执法、受害者救济、<b>替代性低成本融资</b>（银行数字微贷／合作社／伊斯兰融资／应急融资）、社区预防；并开放对 <b>UU P2SK</b> 的评估与修订空间（Komisi XI 议员 Bertu Merlas 同调）。<br><b>④监管回应</b>——OJK 委员 <b>Agusman</b>：议会与学界意见将作为「强化数字金融服务监管」的研究材料，强调消费者保护与跨部门协同；Komdigi 数字空间监管司长 <b>Muchtarul Huda</b>：正推进 <b>PP 71/2019（PSTE）</b>修订，并在起草部级技术规则。<br><b>⑤政策背景</b>——P2P 余额 106.48 万亿盾（+17.02% YoY）、TWP90 5.36%（9 月）、P2P＋paylater 合计近 152 万亿盾（8 月）、消费类占比自 4 月 68% 上升；<b>POJK 32/2025</b> 将 paylater 限于银行与融资公司、其他主体过渡至 <b>2027-12-31</b>，监管并计划<b>限制单一债务人可使用的 paylater 平台数量</b>。</div>
   <div class="policy-meta"><div class="footer-note">📌 <b>4 源</b>（Kompas 12/04 正文直读／ANTARA 12/04／E-Media DPR 官方两稿／Kompas Money 12/04），会议时间、发言人、OJK 与 Komdigi 回应一致；<b>「全面停止」vs「逐步退出路线图」两版官方稿口径冲突，已标待核</b>。 <b>跨模块查重</b>：12-01 条已录 TWP90 5.36%、106.48 万亿盾与 Cak Imin「pinjol 紧急状态」表态，本条<b>不重复数据</b>，只记 12/03 议会层面的「全面停止/退出路线」主张与 OJK、Komdigi 的制度回应；POJK 32/2025 框架与 POJK 40/2024 组合拳已于 09-28 收录，本条只补「平台数量限制计划」。 <b>信号级别</b>：立法/政治压力进入「行业存废」议题，非单纯执法或参数调整，属结构性风险。</div>
+  </div>
   <div class="policy-tags"><span class="tag tag-impact">影响：DPR 提「行业停止/退出路线」 · UU P2SK 修订评估 · PP 71/2019 修订中 · paylater 平台数量限制计划</span><span class="tag tag-region">🇮🇩 印度尼西亚</span></div>
 </div>
 <div class="policy-item" data-source-links='[{"label": "CNBC Indonesia - Mengerikan! Indonesia Sudah Darurat Pinjol（12/01 18:42，Cak Imin 引 OJK 数据）", "url": "https://www.cnbcindonesia.com/market/20261201183649-17-790230/mengerikan-indonesia-sudah-darurat-pinjol"}, {"label": "Infobanknews - Cak Imin Sebut RI Darurat Pinjol, Utang Tembus Rp106,48 Triliun（12/02 14:33）", "url": "https://infobanknews.com/cak-imin-sebut-ri-darurat-pinjol-utang-tembus-rp10648-triliun"}, {"label": "Digivestasi - Menko PM Muhaimin Iskandar Sebut Indonesia Darurat Pinjol（12/02，含 OJK TWP90 5.36% 与 19–34 岁占坏账 50.69% 口径）", "url": "https://www.digivestasi.com/news/detail/bisnis_ekonomi/menko-pm-muhaimin-iskandar-sebut-indonesia-darurat-pinjol-utang-tembus-rp106-48"}]' data-region='印度尼西亚' data-categories='国家监管,消费者保护,风险管理,经营数据' data-business='P2P Lending,Digital Lending,Consumer Finance' data-date='2026-12-01'>
@@ -3147,7 +3156,7 @@ body {
   <div class="policy-tags"><span class="tag tag-impact">影响：BNPL 牌照与收车流程受审 · 摩托车分期焦点 · 议会传唤 CBK</span><span class="tag tag-region">🇰🇪 肯尼亚</span></div>
 </div>
 </div>
-<div class="month-section" data-month="2026-11"><div class="month-title">2026年11月 (N 条)</div>
+<div class="month-section" data-month="2026-11"><div class="month-title">2026年11月 (92 条)</div>
 <div class="policy-item" data-source-links='[{"label": "CNBC Indonesia - Video: OJK Perkuat Kredit Fintech ke UMKM Yang Belum Terjangkau Bank（11/30 14:25，Agusman 披露 LPBBTI Rp106 万亿/+17%）", "url": "https://www.cnbcindonesia.com/tech/20261130120023-39-789673/video-ojk-perkuat-kredit-fintech-ke-umkm-yang-belum-terjangkau-bank"}]' data-region='印度尼西亚' data-categories='市场数据,催收规范,消费者保护' data-business='P2P Lending,Digital Lending,SME Loan' data-urgency='低' data-status='发展中' data-verified='unverified' data-date='2026-11-30'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-low">紧急-低</span><span class="tag tag-region">🇮🇩 印尼</span><span class="tag tag-category">市场数据</span><span class="tag tag-category">催收规范</span><span class="tag tag-category">消费者保护</span><span class="tag tag-status-developing">发展中</span><span class="tag tag-unverified">⚠ 单源待核</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：CNBC Indonesia（2026-11-30 14:25），OJK PVML 监管执行主任 Agusman 节目表述；OJK 月度统计原始公报未取得（ojk.go.id 详情页属已知死接口，不试探）</div>
@@ -4063,7 +4072,7 @@ body {
   <div class="policy-desc">巴基斯坦国家银行(SBP) 于 <b>10/29</b> 发布、自 <b>2026-11-01</b> 起实施 <b>SMEConnect</b>（smeconnect.sbp.org）：①<b>成为中小企业融资申请的唯一渠道</b>——银行与开发金融机构(DFI)现有独立渠道<b>不再接收</b> SME 融资申请，到店或官网申请将被引导至该平台；②申请人可在线查询进度（受理/审批/放款/拒绝），<b>被拒可查看原因</b>，以便补齐材料后再申请；③平台内置<b>实时看板</b>，向 SBP 呈现各机构与行业的申请量、处理、审批、放款、拒贷数据，用于监管监督与机构绩效评估。<b>对出海/对标</b>：SBP 用"统一入口+全流程留痕"把 SME 信贷从各行黑箱审批拉到可监管的透明管道，银行侧的产品与定价差异被压缩、审批时效被公开比较；对在巴做小微/助贷的机构，未来接入或对接该入口将成为与银行合作的必要动作。</div>
   <div class="footer-note">📌 三源交叉（SBP 官方 10/29、PakBanker 10/30、APP 11/8 引联邦税务监察协调人 Saifur Rehman 表态）。</div>
 </div>
-            <div class="month-section" data-month="2026-10"><div class="month-title">2026年10月 (44 条)</div>
+            </div><div class="month-section" data-month="2026-10"><div class="month-title">2026年10月 (54 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Tech Pilipinas - NPC warns online lending apps phonebook access (10/31)", "url": "https://techpilipinas.com/npc-warns-online-lending-apps-access-phonebook-photo-gallery/"}]' data-region='菲律宾' data-categories='消费者保护,风险预警' data-urgency='中' data-status='已实施' data-verified='unverified' data-date='2026-10-31'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-medium">紧急-中</span><span class="tag tag-region">🇵🇭 菲律宾</span><span class="tag tag-category">消费者保护</span><span class="tag tag-category">风险预警</span><span class="tag tag-status-implemented">已实施</span><span class="tag tag-unverified">⚠ 单源待验证</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：Tech Pilipinas (10/31) [单源聚合，低置信]</div>
@@ -4681,7 +4690,7 @@ body {
     <span class="tag tag-date">📅 2026-09-30</span>
   </div>
 </div>
-            <div class="month-section" data-month="2026-09"><div class="month-title">2026年09月 (69 条)</div>
+            </div><div class="month-section" data-month="2026-09"><div class="month-title">2026年09月 (69 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Tapchi Kinhte Tai Chinh - SBV Circular 50/2026 LDR 95% (10/1)", "url": "https://tapchikinhtetaichinh.vn/nang-ty-le-du-no-cho-vay-so-voi-tien-gui-toi-da-len-95-168473.html"}, {"label": "Lao Dong News - SBV extends lending ceiling to 95% (10/1)", "url": "https://news.laodong.vn/tien-te-dau-tu/ngan-hang-nha-nuoc-noi-tran-cho-vay-so-voi-tong-tien-gui-len-toi-95-1775947.ldo"}, {"label": "The Asian Banker - Vietnam consumer credit roundup (10/1)", "url": "https://www.theasianbanker.com/updates-and-articles/nubank-eyes-uk-banking-expansion-through-potential-monzo-acquisition"}]' data-region='越南' data-categories='国家监管,信贷环境' data-urgency='高' data-status='已确认待实施' data-verified='verified' data-date='2026-10-01'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-high">紧急-高</span><span class="tag tag-region">🇻🇳 越南</span><span class="tag tag-category">国家监管</span><span class="tag tag-category">信贷环境</span><span class="tag tag-status-confirmed">已确认待实施</span><span class="tag tag-verified">✅ 3源交叉验证</span></div></div>
   <div class="policy-source">来源：Tapchi Kinh te Tai chinh (10/1) / Lao Dong News (10/1) / The Asian Banker (10/1)</div>
@@ -5708,7 +5717,7 @@ body {
             </div>
 
             </div>
-            <div class="month-section" data-month="2026-08"><div class="month-title">2026年08月 (39 条)</div>
+            <div class="month-section" data-month="2026-08"><div class="month-title">2026年08月 (32 条)</div>
             <div class="policy-item" data-source-links='[{"label": "Daily News Nation - BFIU warns against unauthorised digital loan platforms (8/29)", "url": "https://dailynewnation.com/news/852323"}, {"label": "GLive24 - Bangladesh Issues Warning Against 31 Unauthorised Digital Loan Apps (8/29)", "url": "https://glive24.com/bangladesh-issues-warning-against-31-unauthorised-digital-loan-apps/"}, {"label": "ViewsBangladesh - BB warns against unauthorised digital lending (8/28)", "url": "https://viewsbangladesh.com/category/current-affairs/trade-and-economy/"}, {"label": "ReportBD - BFIU 警告 অননুমোদিত ঋণ অ্যাপ (8/29)", "url": "https://reportbd.net/%E0%A6%85%E0%A6%A8%E0%A6%A8%E0%A7%81%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%BF%E0%A6%A4-%E0%A6%83%E0%A6%A3-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A6/"}]' data-region="孟加拉" data-categories="国家监管,风险预警,消费者保护" data-urgency="高" data-status="已实施" data-verified="verified" data-date="2026-08-29">
               <div class="policy-header"><div class="tags"><span class="tag tag-urgency-high">紧急-高</span><span class="tag tag-region">孟加拉 🇧🇩</span><span class="tag tag-category">国家监管</span><span class="tag tag-category">风险预警</span><span class="tag tag-category">消费者保护</span><span class="tag tag-status-active">已实施</span><span class="tag tag-verified">✅ 4源交叉验证</span><span class="tag tag-new">NEW</span></div></div>
               <div class="policy-source">
@@ -6327,10 +6336,6 @@ body {
 </div>
 
 <!-- ============================================================ -->
-</div>
-</div>
-</div>
-
 
 <!-- module-app -->
 <div class="module-panel panel-app" id="module-app">
@@ -6454,7 +6459,7 @@ body {
             </div>
             <div class="collapsible-content">
             <!-- ===== 2026-08 监控周期 ===== -->
-                        <div class="month-section" data-month="2026-12"><div class="month-title">2026年12月 信号 (N 条)</div>
+                        <div class="month-section" data-month="2026-12"><div class="month-title">2026年12月 信号 (6 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Index Next Thailand - Promise Thailand and Lukthung Network Target Factory Workers（12/14，11/20 于 Samut Prakan 工厂区办 Promise Pa Muan 路演）", "url": "https://iconnexthailand.com/en/business-en/promise-lukthung-network-factory-workers-roadshow-2026-en/"}, {"label": "The News Matters - สินเชื่อพรอมิส ร่วมกับ ลูกทุ่งเน็ตเวิร์ก จัดมินิคอนเสิร์ตพรอมิสพาม่วน（12/12 18:12）", "url": "https://www.thenewsmatters.com/post/promise-thailand-lukthung-network-mini-concert-2026"}]' data-app='PROMISE' data-category='经营主体异动' data-region='TH' data-urgency='低' data-status='已实施' data-verified='verified' data-date='2026-12-14'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-low">紧急-低</span><span class="tag tag-region">🇹🇭 泰国</span><span class="tag tag-category">经营主体异动</span><span class="tag tag-status-active">已实施</span><span class="tag tag-verified">✅ 2源</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：Index Next Thailand（12/14 英文稿）、The News Matters（12/12 泰文稿），均据 Promise (Thailand) 公司口径</div>
@@ -6491,6 +6496,7 @@ body {
   <div class="policy-date">2026-12-04</div>
   <div class="policy-desc"><b>①形式</b>——FINNIX（运营主体 บริษัท มันนิกซ์ จำกัด／MONIX，隶属 SCBX，持 Nano Finance 牌照）12/04 宣布与泰国邮政（ไปรษณีย์ไทย）、招聘平台 JobSync、KOL 平台 Tellscore 合作，以「职业机会＋收入能力」为内容主线，替代单纯借贷诉求获客。<br><b>②官方口径数据</b>——目标触达/连接 <b>3 万+</b> 泰国人；职业类内容互动同比 <b>+38%</b>；调研称过半用户对全职之外的收入方式（兼职、自由职业）有兴趣（以上均为 FINNIX 自述，未获第三方核验）。<br><b>③战略解读</b>——与 11/27「不成为高利贷受害者」反诈 campaign 构成<b>「风险教育＋收入端」双线叙事</b>：在 BoT 20%/年定价上限（2027-01-01 生效）压缩价格竞争空间的背景下，头部玩家把预算转向品牌信任与还款能力前置（收入来源）教育，属「非价格维度」卡位。</div>
   <div class="policy-meta"><div class="footer-note">📌 <b>2 源</b>（Kaohoon International 12/04／MoneyLifeNews 12/04），均为新闻稿转述，数据未获第三方核验，标 unverified。 <b>跨模块查重</b>：与 11-27「反高利贷 campaign」条、11-27/28「Abacus Digital 累计放款 240 亿铢」条为不同 campaign，不重复；本条只记 12/04 新增合作方与内容策略转向。 <b>观察点</b>：泰国邮政渠道是否转化为线下获客与还款触点，需看后续是否披露转化数据。</div>
+  </div>
   <div class="policy-tags"><span class="tag tag-impact">影响：收入端叙事获客 · 3 万+ 触达目标 · 职业内容互动 +38% · 与反诈 campaign 双线</span><span class="tag tag-region">🇹🇭 泰国</span></div>
 </div>
 <div class="policy-item" data-source-links='[{"label": "AC News - แอปฟินนิกซ์จุดกระแสเตือนภัยเงินกู้ผิดกฎหมาย ผนึกสื่อออฟไลน์ ผสานพลังอินฟลูเอนเซอร์（11/27，反高利贷 campaign、线下路牌改造、延续至 2027 年初）", "url": "https://www.acnews.net/detailnews.php?news_id=N256869383"}, {"label": "AC News - ฟินนิกซ์ แอปเงินกู้คู่คนทำมาหากิน เปิดตัวเป็นทางการหลังยอดดาวน์โหลดพุ่ง 3.5 ล้านครั้ง（11/29，350 万下载、放款超 30 亿铢、年底目标 50 亿、最高 10 万铢、2.75%/月）", "url": "https://www.acnews.net/detailnews.php?news_id=N256455595"}]' data-app="FINNIX" data-region='泰国' data-categories='竞品动态,品牌营销,经营数据' data-business='Nano Finance,Digital Lending,Personal Loan' data-urgency='低' data-status='经营信号' data-verified='unverified' data-date='2026-11-29'>
@@ -6512,7 +6518,7 @@ body {
   <div class="policy-tags"><span class="tag tag-impact">影响：240 亿铢累计放款 · 2,000 万下载/400 万月活 · 女性 63% · 支持 Open Data</span><span class="tag tag-region">🇹🇭 泰国</span></div>
 </div>
 </div>
-<div class="month-section" data-month="2026-11"><div class="month-title">2026年11月 信号 (N 条)</div>
+<div class="month-section" data-month="2026-11"><div class="month-title">2026年11月 信号 (14 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Philstar / AB Capital Securities - Digital lender NPLs climb; GCash bucks the trend（11/25 17:26）", "url": "https://www.philstar.com/business/stock-commentary/2026/11/25/2572592/digital-lender-npls-climb-gcash-bucks-trend"}, {"label": "Bistado - Bad loans sa digital lenders umakyat, GCash salungat sa trend（11/26）", "url": "https://bistado.ph/bad-loans-sa-digital-lenders-umakyat-gcash-salungat-sa-trend/"}]' data-region='菲律宾' data-categories='竞品动态,经营数据,风险管理' data-business='Digital Lending,Personal Loan,E-wallet' data-urgency='中' data-status='经营信号' data-verified='verified' data-date='2026-11-27'>
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-medium">紧急-中</span><span class="tag tag-region">🇵🇭 菲律宾</span><span class="tag tag-category">竞品动态</span><span class="tag tag-category">经营数据</span><span class="tag tag-category">风险管理</span><span class="tag tag-status-active">经营信号</span><span class="tag tag-verified">✅ 2源交叉验证</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-source">来源：Philstar／AB Capital（11/25 17:26）／ Bistado（11/26）</div>
@@ -6650,7 +6656,7 @@ body {
   <div class="policy-date">2026-11-03</div>
   <div class="policy-desc">KTB+AIS+PTT OR合资虚拟银行<b>CLICX</b>(11/3)宣布选用伦敦核心银行技术商<b>Thought Machine的Vault Core</b>作核心银行平台，自称系泰国虚拟银行入选者中<b>首家按BoT时间表可开业运营</b>的一家。CLICX称将利用手机/零售/支付渠道<b>经客户同意数据</b>为自由职业者、日结工与小微企业授信，相关个人数据使用须合规泰国PDPA。<b>对出海机构</b>：与10/31"CLICX正式运营"叠加，虚拟银行核心系统选型落地、以替代数据抢客，加剧泰国非银/虚拟银行生态对中小借款人竞争；公司/母公司口径待核。</div>
 </div>
-            <div class="month-section" data-month="2026-10"><div class="month-title">2026年10月 信号 (6 条)</div>
+            </div><div class="month-section" data-month="2026-10"><div class="month-title">2026年10月 信号 (7 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Thai Times - Thailand Launches First Virtual Bank (10/31)", "url": "https://thaitimes.com/thailand-launches-first-virtual-bank-as-demand-for-digital-financial-services-surges"}, {"label": "Prachachat - BoT一周年：虚拟银行现状 (10/31)", "url": "https://www.prachachat.net/no1/news-2088743"},{ "label": "Techsauce - KTB-AIS-OR CLICX背景", "url": "https://techsauce.co/tags/ais"}]' data-app="CLICX" data-categories="经营主体异动,监管政策" data-urgency="中" data-status="已确认" data-verified="unverified" data-date="2026-10-31">
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-medium">紧急-中</span><span class="tag tag-category">经营主体异动</span><span class="tag tag-category">监管政策</span><span class="tag tag-app-name">CLICX</span><span class="tag tag-status-active">已确认</span><span class="tag tag-unverified">⚠ 2源待验证</span><span class="tag tag-new">NEW</span></div></div>
   <div class="policy-title">📱 泰国首家虚拟银行CLICX(KTB+AIS+OR合资)正式运营：主打移动个人贷款/数字银行，当前唯一运营、另有2家获牌拟2027初开业</div>
@@ -6680,7 +6686,8 @@ body {
   <div class="policy-title">[风险预警 · 全行业] Pantip热帖控诉Pico Finance伪装合法+非法APP"借5000到手3000"，Pathum Thani悲剧引发全民声讨</div>
   <div class="policy-date">2026-10-07</div>
   <div class="policy-desc">Pantip出现高热帖(10/7)：<b>用户控诉Pico Finance牌照被"伪装合法"</b>——以合法牌照为幌子，实际通过"隐藏手续费"、强制购买优惠券/套餐等方式规避36%利率上限。同时，<b>非法APP"借5000到手3000"</b>（砍头息40%），逾期后群发骚扰通讯录。Pathum Thani贷款诈骗致3人死亡事件（Bangkok Post 10/7报道）进一步激化社会情绪。帖子质疑政府监管不力，呼吁"冻结mule账户、锁死非法APP、吊销伪装Pico Finance牌照"。BoT同日宣布下架10款未授权借贷APP。<b>影响评估</b>：社会舆论对借贷APP的信任度持续下降，可能推动BoT/DES加速APP审查立法。</div>
-  <div class="footer-note">📌 第六大信号维度 · 行业风险信号：Pantip投诉+Pathum Thani悲剧+BoT执法行动三者联动，反映泰国社会对非法/灰产借贷APP的容忍度已降至临界点。</div>
+  <div class="footer-note">📌 第六大信号维度 · 行业风险信号：Pantip投诉+Pathum Thani悲剧+BoT执法行动三者联动，反映泰国社会对非法/灰产借贷APP的容忍度已降至临界点。
+</div></div>
 
 <div class="policy-item" data-source-links='[{"label": "ACNews - อบาคัส ดิจิทัล คว้ารางวัล Digital CX Award 2024 (9/30)", "url": "https://www.acnews.net/detailnews.php?news_id=N256791179"}, {"label": "The Digital Banker - thedigitalcxawards2024", "url": "https://www.thedigitalbanker.com/digital-cx-awards-2024/"}, {"label": "Thai Times - Abacus Digital AI Initiative (10/3)", "url": "https://thaitimes.com/abacus-digital-s-ai-initiative-revolutionizes-thai-lending-landscape"}]' data-app="MoneyThunder" data-categories="经营主体异动,社媒讨论" data-urgency="低" data-status="已确认" data-verified="verified" data-date="2026-10-05">
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-low">紧急-低</span><span class="tag tag-category">经营主体异动</span><span class="tag tag-category">社媒讨论</span><span class="tag tag-app-name">MoneyThunder</span><span class="tag tag-status-active">已确认</span><span class="tag tag-verified">✅ 3源交叉验证</span></div></div>
@@ -6706,7 +6713,7 @@ body {
   <div class="policy-desc">Grab Holdings (BKK:GRAB80) 股价10月2日收于<b>10.40泰铢</b>（-0.95%），较52周高点21.70泰铢<b>下跌约52%</b>创三年新低。CEO <b>Anthony Tan</b>于9月21日买入<b>1040万股普通股</b>，交易总额<b>$2990万</b>——市场解读为管理层对Atome收购长期价值的信心信号。美银(BofA)分析师Sachin Salgaonkar将目标价从$4.90下调至<b>$4.50</b>维持买入评级。<b>背景</b>：Grab以$14.9亿收购Atome Financial 60%股权（9/25 APP模块已收录），CFO Peter Oey表示消费信贷是"下一个层级"战略，2028年目标：金融服务EBITDA $5亿、贷款组合超$60亿。高管大额增持+收购整合推进中，对泰国市场Atome（含前Atome TH）在Grab生态内的消费金融布局有直接影响。</div>
   <div class="footer-note">📌 第六大信号维度 · 经营主体异动：与9/25条目跨月联动——股价信号为Atome收购后的市场信心测试，高管增持通常被视为"底部级"信号。关注Q4 Atome在泰国消费金融的整合进度。</div>
 </div>
-            <div class="month-section" data-month="2026-09"><div class="month-title">2026年09月 信号 (10 条)</div>
+            </div><div class="month-section" data-month="2026-09"><div class="month-title">2026年09月 信号 (11 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Thai Times - BoT identifies 10 illegal loan apps (9/30)", "url": "https://thaitimes.com/bank-of-thailand-targets-illegal-mobile-loan-apps"}, {"label": "Thailandtv.news - BoT illegal activities framework (9/30)", "url": "https://thailandtv.news/thailand-business-news-bank-of-thailand-introduces-measures-to-protect-financial-sector-from-illegal-activities/"}]' data-app="跨市场(App Store/Google Play)" data-categories="监管政策,风险预警" data-urgency="高" data-status="发展中" data-verified="verified" data-date="2026-09-30">
   <div class="policy-header"><div class="tags"><span class="tag tag-urgency-high">紧急-高</span><span class="tag tag-category">监管政策</span><span class="tag tag-category">风险预警</span><span class="tag tag-app-name">跨市场</span><span class="tag tag-status-progress">发展中</span><span class="tag tag-verified">✅ 2源交叉验证</span></div></div>
   <div class="policy-source">来源：Thai Times (9/30) / Thailand Business News (9/30)</div>
@@ -6802,7 +6809,7 @@ body {
             </div>
 
             </div>
-            <div class="month-section" data-month="2026-08"><div class="month-title">2026年08月 信号 (14 条)</div>
+            <div class="month-section" data-month="2026-08"><div class="month-title">2026年08月 信号 (13 条)</div>
             <div class="policy-item" data-source-links='[{"label": "Thai Times - CLICX Unveils Next-Gen Digital Bank (8/31)", "url": "https://thaitimes.com/clicx-unveils-next-gen-digital-bank"}, {"label": "SecretIT - AIS x CLICX เปิดให้บริการวันแรก (6/19)", "url": "https://www.secretit.com/"}, {"label": "CLICX Bank App Store listing (Finance #42 Thailand)", "url": "https://apps.apple.com/th/app/clicx-bank/"}]' data-app="CLICX Bank" data-categories="经营主体异动,社媒讨论" data-urgency="中" data-status="已确认" data-verified="verified" data-date="2026-08-31">
               <div class="policy-header"><div class="tags"><span class="tag tag-urgency-medium">紧急-中</span><span class="tag tag-category">经营主体异动</span><span class="tag tag-category">社媒讨论</span><span class="tag tag-status-confirmed">已确认</span><span class="tag tag-verified">✅ 3源交叉验证</span><span class="tag tag-new">NEW</span></div></div>
               <div class="policy-source">来源：Thai Times (8/31) / SecretIT (6/19) / Apple App Store 排名 / CLICX Bank PLC（KTB + AIS + OR 合资）</div>
@@ -7673,10 +7680,6 @@ body {
 
 <!-- ============================================================ -->
 </div>
-</div>
-</div>
-</div>
-</div>
 
 
 <!-- Bottom Navigation -->
@@ -7738,6 +7741,48 @@ body {
         var statsContainer = panel.querySelector('.stats-grid');
         var timelineEl = panel.querySelector('.timeline');
         if (!timelineEl) return;
+
+        // ── 时间轴结构自愈（2026-12-17）：历史条目存在未闭合 div，导致
+        //    month-section 相互嵌套、月份标题统计错乱（12 月显示全量条数）。
+        //    按 data-date 重新分组，强制 month-section 为 timeline 直接子元素。
+        (function normalizeTimeline(tl) {
+            var secs = Array.prototype.slice.call(tl.querySelectorAll('.month-section'));
+            if (secs.length < 2) return;
+            var nested = secs.some(function(s) { return s.querySelector('.month-section'); });
+            if (!nested) return;
+            var items = Array.prototype.slice.call(tl.querySelectorAll('.policy-item'));
+            var months = [], titles = {};
+            secs.forEach(function(s) {
+                var m = s.getAttribute('data-month');
+                if (!m || titles[m]) return;
+                months.push(m);
+                var t = s.querySelector('.month-title');
+                titles[m] = t ? t.textContent.split('(')[0].trim() : m;
+            });
+            var groups = {};
+            months.forEach(function(m) { groups[m] = []; });
+            items.forEach(function(it) {
+                var d = it.getAttribute('data-date') || '';
+                var m = d.slice(0, 7);
+                if (!groups[m]) { groups[m] = []; months.push(m); titles[m] = m.replace('-', '年') + '月'; }
+                groups[m].push(it);
+            });
+            var frag = document.createDocumentFragment();
+            months.forEach(function(m) {
+                if (!groups[m].length) return;
+                var sec = document.createElement('div');
+                sec.className = 'month-section';
+                sec.setAttribute('data-month', m);
+                var ti = document.createElement('div');
+                ti.className = 'month-title';
+                ti.textContent = titles[m] + ' (' + groups[m].length + ' 条)';
+                sec.appendChild(ti);
+                groups[m].forEach(function(it) { sec.appendChild(it); });
+                frag.appendChild(sec);
+            });
+            while (tl.firstChild) tl.removeChild(tl.firstChild);
+            tl.appendChild(frag);
+        })(timelineEl);
 
         if (tabsContainer) {
             tabsContainer.querySelectorAll('.tab').forEach(function(t) {
