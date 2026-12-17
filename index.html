@@ -7,7 +7,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <title>PraxisFit — 全球金融科技监控中枢</title>
-    <meta name="description" content="跨境支付情报、泰国金融监管、全球股市行情，每日自动更新">
+    <meta name="description" content="跨境支付情报、泰国金融监管、全球股市行情，每日 19:00 自动更新">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
     <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
     <style>
@@ -22,50 +22,52 @@
             --radius: 20px; --radius-sm: 12px;
             --shadow: 0 2px 12px rgba(0,0,0,0.06); --shadow-lg: 0 8px 32px rgba(0,0,0,0.08);
         }
-        html, body { font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
-        body { padding-bottom: 80px; min-height: 100vh; }
-        .header { padding: 16px 20px 12px; display: flex; align-items: center; justify-content: space-between; }
+        html, body { font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; overflow-x: clip; }
+        body { padding-bottom: 84px; min-height: 100vh; width: 100%; max-width: 100%; }
+        .header { padding: 18px 20px 14px; display: flex; align-items: center; justify-content: space-between; }
         .header-left { display: flex; align-items: center; gap: 12px; }
         .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--accent-green-light); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
-        .header-title { font-size: 0.75rem; color: var(--text-secondary); }
-        .header-name { font-size: 1rem; font-weight: 700; }
-        .header-actions { display: flex; gap: 8px; }
-        .header-btn { width: 36px; height: 36px; border-radius: 50%; background: var(--card); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 1rem; transition: transform 0.2s; }
-        .header-btn:active { transform: scale(0.92); }
-        .status-bar { margin: 0 20px 16px; padding: 14px 16px; background: var(--accent-green); border-radius: var(--radius); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-        .status-left h2 { font-size: 1rem; font-weight: 800; margin-bottom: 2px; }
-        .status-left p { font-size: 0.7rem; opacity: 0.85; }
-        .status-right { text-align: right; display: flex; flex-direction: column; gap: 2px; }
-        .status-row { display: flex; align-items: baseline; justify-content: flex-end; gap: 6px; }
-        .status-count { font-size: 1.3rem; font-weight: 900; font-variant-numeric: tabular-nums; }
-        .status-label { font-size: 0.6rem; opacity: 0.8; }
-        .status-visits { display: flex; gap: 10px; font-size: 0.7rem; opacity: 0.9; font-variant-numeric: tabular-nums; }
-        .status-visits span { font-weight: 700; }
-        .section { margin: 0 20px 20px; }
-        .section-title { font-size: 1rem; font-weight: 700; margin-bottom: 12px; }
+        .header-title { font-size: 0.72rem; color: var(--text-secondary); letter-spacing: 0.02em; }
+        .header-name { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; }
+
+        .status-bar { margin: 0 20px 18px; padding: 14px 18px; background: var(--accent-green); border-radius: var(--radius); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .status-left h2 { font-size: 1rem; font-weight: 800; margin-bottom: 3px; }
+        .status-left p { font-size: 0.7rem; opacity: 0.88; }
+        .status-right { text-align: right; display: flex; align-items: baseline; gap: 6px; flex-shrink: 0; }
+        .status-count { font-size: 1.5rem; font-weight: 900; font-variant-numeric: tabular-nums; line-height: 1; }
+        .status-label { font-size: 0.62rem; opacity: 0.85; }
+
+        .section { margin: 0 20px 18px; }
+        .section-title { font-size: 0.95rem; font-weight: 700; margin-bottom: 12px; }
         .modules { display: flex; flex-direction: column; gap: 14px; }
-        .module { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; color: var(--text); display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; position: relative; overflow: hidden; min-height: 140px; }
+        .module { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; color: var(--text); display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; position: relative; overflow: hidden; }
         .module:active { transform: scale(0.98); box-shadow: var(--shadow-lg); }
         .module-accent { height: 4px; width: 100%; flex-shrink: 0; }
         .module-payment .module-accent { background: linear-gradient(90deg, #f97316, #fb923c); }
         .module-policy .module-accent { background: linear-gradient(90deg, #3b82f6, #60a5fa); }
         .module-stock .module-accent { background: linear-gradient(90deg, #8b5cf6, #a78bfa); }
-        .module-body { flex: 1; display: flex; flex-direction: column; padding: 14px 18px 12px; }
-        .module-header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
-        .module-icon { width: 44px; height: 44px; border-radius: 13px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; flex-shrink: 0; }
+        .module-body { display: flex; flex-direction: column; padding: 15px 18px 13px; }
+        .module-header { display: flex; align-items: center; gap: 13px; }
+        .module-icon { width: 44px; height: 44px; border-radius: 13px; display: flex; align-items: center; justify-content: center; font-size: 1.35rem; flex-shrink: 0; }
         .module-payment .module-icon { background: var(--accent-orange-light); }
         .module-policy .module-icon { background: var(--accent-blue-light); }
         .module-stock .module-icon { background: var(--accent-purple-light); }
         .module-title { font-size: 1rem; font-weight: 700; }
-        .module-desc { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.6; flex: 1; }
-        .module-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); }
-        .module-badge { font-size: 0.68rem; font-weight: 600; padding: 3px 10px; border-radius: 100px; background: var(--accent-green-light); color: #4d7c0f; }
-        .module-visits { font-size: 0.65rem; color: var(--text-tertiary); font-variant-numeric: tabular-nums; }
-        .module-arrow { font-size: 1.2rem; color: var(--text-tertiary); font-weight: 300; margin-left: 8px; }
+        .module-sub { font-size: 0.74rem; color: var(--text-secondary); margin-top: 3px; }
+        .module-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 13px; padding-top: 11px; border-top: 1px solid var(--border); }
+        .fresh { display: inline-flex; align-items: center; gap: 6px; font-size: 0.7rem; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+        .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-tertiary); flex-shrink: 0; }
+        .fresh.is-ok .dot { background: #22c55e; }
+        .fresh.is-warn .dot { background: #f59e0b; }
+        .fresh.is-stale .dot { background: #ef4444; }
+        .fresh.is-unknown .dot { background: #d1d5db; }
+        .module-arrow { font-size: 1.25rem; color: var(--text-tertiary); font-weight: 300; line-height: 1; }
+
+        .footnote { margin: 0 20px 8px; font-size: 0.66rem; color: var(--text-tertiary); line-height: 1.7; }
 
         .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: var(--card); border-top: 1px solid var(--border); display: flex; justify-content: space-around; padding: 8px 0; padding-bottom: max(8px, env(safe-area-inset-bottom)); z-index: 100; }
         .nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: var(--text-tertiary); font-size: 0.6rem; font-weight: 500; padding: 4px 12px; border-radius: 12px; transition: color 0.2s, background 0.2s; }
-        .nav-item.active { color: var(--accent-green); background: var(--accent-green-light); }
+        .nav-item.active { color: #4d7c0f; background: var(--accent-green-light); }
         .nav-icon { font-size: 1.2rem; }
         @media (min-width: 768px) { body { max-width: 430px; margin: 0 auto; } .bottom-nav { max-width: 430px; left: 50%; transform: translateX(-50%); } }
     </style>
@@ -76,17 +78,19 @@
             <div class="avatar">🦉</div>
             <div><div class="header-title">监控中枢</div><div class="header-name">PraxisFit</div></div>
         </div>
-        <div class="header-actions">
-            <button class="header-btn" id="btn-search">🔍</button>
-        </div>
     </header>
+
     <div class="status-bar">
-        <div class="status-left"><h2>今日监控</h2><p>3 个面板 · 每日19:00更新</p></div>
+        <div class="status-left">
+            <h2>今日监控</h2>
+            <p>3 个面板 · 每日 19:00 自动更新</p>
+        </div>
         <div class="status-right">
-            <div class="status-row"><span class="status-count">270+</span><span class="status-label">条目</span></div>
-            <div class="status-visits">总访问 <span id="stat-total">--</span> · 今日 <span id="stat-today">--</span></div>
+            <span class="status-count" id="stat-fresh">—</span>
+            <span class="status-label">已更新</span>
         </div>
     </div>
+
     <div class="section">
         <div class="section-title">监控面板</div>
         <div class="modules">
@@ -95,54 +99,55 @@
                 <div class="module-body">
                     <div class="module-header">
                         <div class="module-icon">💳</div>
-                        <div class="module-title">跨境支付情报</div>
-                    </div>
-                    <div class="module-desc">全球支付政策 · Crypto 监管 · 品牌战略</div>
-                    <div class="module-footer">
-                        <span class="module-badge">107 条</span>
-                        <div style="display:flex;align-items:center;gap:4px;">
-                            <span class="module-visits"><span class="visit-count" data-page="payment">--</span></span>
-                            <span class="module-arrow">›</span>
+                        <div>
+                            <div class="module-title">跨境支付情报</div>
+                            <div class="module-sub">政策法规 · Crypto 监管 · 品牌与市场</div>
                         </div>
+                    </div>
+                    <div class="module-footer">
+                        <span class="fresh is-unknown" data-page="payment"><i class="dot"></i><span class="fresh-text">检查中…</span></span>
+                        <span class="module-arrow">›</span>
                     </div>
                 </div>
             </a>
+
             <a href="/policy-monitor/" class="module module-policy">
                 <div class="module-accent"></div>
                 <div class="module-body">
                     <div class="module-header">
                         <div class="module-icon">🛡️</div>
-                        <div class="module-title">泰国政策监控</div>
-                    </div>
-                    <div class="module-desc">BNPL · Personal Loan · 出海监管动态</div>
-                    <div class="module-footer">
-                        <span class="module-badge">165 条</span>
-                        <div style="display:flex;align-items:center;gap:4px;">
-                            <span class="module-visits"><span class="visit-count" data-page="policy">--</span></span>
-                            <span class="module-arrow">›</span>
+                        <div>
+                            <div class="module-title">泰国政策监控</div>
+                            <div class="module-sub">BNPL · 个人贷 · 出海监管三模块</div>
                         </div>
+                    </div>
+                    <div class="module-footer">
+                        <span class="fresh is-unknown" data-page="policy"><i class="dot"></i><span class="fresh-text">检查中…</span></span>
+                        <span class="module-arrow">›</span>
                     </div>
                 </div>
             </a>
+
             <a href="/stock-dash/" class="module module-stock">
                 <div class="module-accent"></div>
                 <div class="module-body">
                     <div class="module-header">
                         <div class="module-icon">📈</div>
-                        <div class="module-title">股市盯盘看板</div>
-                    </div>
-                    <div class="module-desc">A 股·港股·美股 · 基金净值 · 宏观指标</div>
-                    <div class="module-footer">
-                        <span class="module-badge">三市</span>
-                        <div style="display:flex;align-items:center;gap:4px;">
-                            <span class="module-visits"><span class="visit-count" data-page="stock">--</span></span>
-                            <span class="module-arrow">›</span>
+                        <div>
+                            <div class="module-title">股市盯盘看板</div>
+                            <div class="module-sub">A 股 · 港股 · 美股 · 基金净值</div>
                         </div>
+                    </div>
+                    <div class="module-footer">
+                        <span class="fresh is-unknown" data-page="stock"><i class="dot"></i><span class="fresh-text">检查中…</span></span>
+                        <span class="module-arrow">›</span>
                     </div>
                 </div>
             </a>
         </div>
     </div>
+
+    <div class="footnote">数据每日 19:00 自动采集与更新 · 面板内容由自动监控生成，仅供内部参考</div>
 
     <nav class="bottom-nav">
         <a href="/" class="nav-item active"><span class="nav-icon">🏠</span><span>首页</span></a>
@@ -150,53 +155,89 @@
         <a href="/policy-monitor/" class="nav-item"><span class="nav-icon">🛡️</span><span>政策</span></a>
         <a href="/stock-dash/" class="nav-item"><span class="nav-icon">📈</span><span>股市</span></a>
     </nav>
+
     <script>
-        /* ── 访问统计 v2 ──────────────────────────
-           portal       → 总PV（每次加载递增）
-           portal-today → 今日UV（每浏览器每天递增一次）
-           pv_{page}    → 子页面每日UV（卡片展示）
-        ─────────────────────────────────────────── */
-        (function() {
-            var BASE = 'https://counterapi.com/api/praxisfit.me/view/';
-            var today = new Date().toISOString().slice(0, 10);
+    /* ── 面板新鲜度（2026-12-17）─────────────────────────────
+       只读取每个面板页面开头一段（Range 220KB），从中提取
+       「数据日期」的最大值（过滤掉未来生效日），据此显示
+       「数据截至 MM-DD」。取不到就显示「更新时间未知」，
+       不显示任何占位假数字。
+       ──────────────────────────────────────────────────── */
+    (function () {
+        var CHUNK = 220000;
 
-            // ① 总访问：每次页面加载都递增
-            fetch(BASE + 'portal')
-                .then(function(r) { return r.json(); })
-                .then(function(d) {
-                    document.getElementById('stat-total').textContent = d.value || d.count || 0;
-                })
-                .catch(function() {});
+        function parseDate(y, m, d) {
+            var dt = new Date(+y, +m - 1, +d);
+            if (isNaN(dt.getTime())) return null;
+            if (dt.getFullYear() !== +y || dt.getMonth() !== +m - 1 || dt.getDate() !== +d) return null;
+            return dt;
+        }
 
-            // ② 今日访问：每个浏览器每天只递增一次
-            if (localStorage.getItem('pv_portal_date') !== today) {
-                fetch(BASE + 'portal-today')
-                    .then(function(r) { return r.json(); })
-                    .then(function(d) {
-                        document.getElementById('stat-today').textContent = d.value || d.count || 0;
-                    })
-                    .catch(function() {});
-                localStorage.setItem('pv_portal_date', today);
-            } else {
-                fetch(BASE + 'portal-today')
-                    .then(function(r) { return r.json(); })
-                    .then(function(d) {
-                        document.getElementById('stat-today').textContent = d.value || d.count || 0;
-                    })
-                    .catch(function() {});
+        function maxPastDate(text, re) {
+            var m, best = null, today = new Date();
+            today.setHours(23, 59, 59, 999);
+            re.lastIndex = 0;
+            while ((m = re.exec(text)) !== null) {
+                var dt = parseDate(m[1], m[2], m[3]);
+                if (!dt || dt > today) continue;
+                if (!best || dt > best) best = dt;
             }
+            return best;
+        }
 
-            // ③ 子页面卡片访问数（只读，不递增，计数器由子页面自身维护）
-            var PAGE_KEYS = { payment: 'payment', policy: 'policy-monitor', stock: 'stock-dash' };
-            document.querySelectorAll('.visit-count').forEach(function(el) {
-                var page = el.dataset.page;
-                var key = PAGE_KEYS[page] || page;
-                fetch(BASE + key)
-                    .then(function(r) { return r.json(); })
-                    .then(function(d) { el.textContent = d.value || d.count || 0; })
-                    .catch(function() { el.textContent = '--'; });
+        var PAGES = {
+            payment: { url: '/payment-intel/', re: /(20\d{2})\.(\d{1,2})\.(\d{1,2})/g },
+            policy:  { url: '/policy-monitor/', re: /data-date=["'](20\d{2})-(\d{2})-(\d{2})["']/g },
+            stock:   { url: '/stock-dash/', re: /(20\d{2})-(\d{2})-(\d{2})/g }
+        };
+
+        function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+        function render(el, dt) {
+            var box = el.querySelector('.fresh-text');
+            var base = el.className.replace(/\s*is-\w+/g, '');
+            if (!dt) {
+                el.className = base + ' is-unknown';
+                box.textContent = '更新时间未知';
+                return false;
+            }
+            var now = new Date();
+            var days = Math.floor((new Date(now.getFullYear(), now.getMonth(), now.getDate()) -
+                                   new Date(dt.getFullYear(), dt.getMonth(), dt.getDate())) / 86400000);
+            var label = days <= 0 ? '今日已更新' : '数据截至 ' + pad(dt.getMonth() + 1) + '-' + pad(dt.getDate());
+            el.className = base + (days <= 2 ? ' is-ok' : (days <= 7 ? ' is-warn' : ' is-stale'));
+            box.textContent = label;
+            return days <= 2;
+        }
+
+        var nodes = Array.prototype.slice.call(document.querySelectorAll('.fresh[data-page]'));
+        var okCount = 0, done = 0;
+
+        nodes.forEach(function (el) {
+            var cfg = PAGES[el.dataset.page];
+            if (!cfg) { render(el, null); done++; return; }
+            var ctrl = ('AbortController' in window) ? new AbortController() : null;
+            fetch(cfg.url, {
+                headers: { 'Range': 'bytes=0-' + CHUNK },
+                signal: ctrl ? ctrl.signal : undefined,
+                cache: 'no-store'
+            })
+            .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.text(); })
+            .then(function (txt) {
+                if (ctrl) ctrl.abort();
+                if (render(el, maxPastDate(txt, cfg.re))) okCount++;
+            })
+            .catch(function () { render(el, null); })
+            .then(function () {
+                done++;
+                if (done === nodes.length) {
+                    document.getElementById('stat-fresh').textContent = okCount + '/' + nodes.length;
+                }
             });
-        })();
+        });
+
+        if (!nodes.length) document.getElementById('stat-fresh').textContent = '—';
+    })();
     </script>
 </body>
 </html>
