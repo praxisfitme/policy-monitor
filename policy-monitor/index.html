@@ -663,15 +663,15 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
         font-weight: 400;
         font-size: 0.6875rem;
     }
-    .ranking-table--gp td:nth-child(3)::before { content: "月下载 "; }
-    .ranking-table--gp td:nth-child(4)::before { content: "投放 "; }
-    .ranking-table--gp td:nth-child(5)::before { content: "7日趋势 "; }
-    .ranking-table--gp td:nth-child(6)::before { content: "运营商 "; }
-    .ranking-table--gp td:nth-child(7)::before { content: "商店 "; }
-    .ranking-table--as td:nth-child(3)::before { content: "投放 "; }
-    .ranking-table--as td:nth-child(4)::before { content: "7日趋势 "; }
-    .ranking-table--as td:nth-child(5)::before { content: "运营商 "; }
-    .ranking-table--as td:nth-child(6)::before { content: "商店 "; }
+    .ranking-table--gp td:nth-child(3)::before { content: "安装 "; }
+    .ranking-table--gp td:nth-child(4)::before { content: "评分 "; }
+    .ranking-table--gp td:nth-child(5)::before { content: "评价数 "; }
+    .ranking-table--gp td:nth-child(6)::before { content: "更新 "; }
+    .ranking-table--gp td:nth-child(7)::before { content: "权限 "; }
+    .ranking-table--as td:nth-child(3)::before { content: "评分 "; }
+    .ranking-table--as td:nth-child(4)::before { content: "评价数 "; }
+    .ranking-table--as td:nth-child(5)::before { content: "更新 "; }
+    .ranking-table--as td:nth-child(6)::before { content: "开发者 "; }
 
     .ranking-table .company-cell { max-width: none; }
     .ranking-table .store-rank { font-size: 0.75rem; line-height: 1.55; }
@@ -6347,7 +6347,7 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
         <div class="header-body">
             <div class="subtitle">
                 监控泰国市场借贷类 APP 投放量前 15 名的同业及其运营公司近期动态，聚焦五大信号：<b>①客户投诉</b>（Pantip / Facebook 投诉群组 / OCPB / Consumer Court） / <b>②社媒讨论</b>（TikTok / Facebook / X / 评论区 / 官方社媒） / <b>③监管政策</b>（BoT / DES / OCPB / App Store &amp; Google Play 下架通知） / <b>④风险预警</b>（催收骚扰 / 利率欺诈 / 牌照异常 / 主体变更） / <b>⑤经营主体异动</b>（TOP20 APP 对应公司/开发者/母公司新闻、财报、并购、战略调整、奖项）。<br>
-                基础数据：可靠渠道投放量榜单 + SimilarWeb/icharts 商店排名交叉验证（2026-09-07 周更）。投放量原始数据停更期间，以商店排名变动和经营主体异动为主要更新依据。
+                基础数据：<b>97lejian.com 开放数据</b>（Google Play / App Store 官方商店逐包快照，每日刷新：在架状态 / 安装量 / 评分 / 评价数 / 敏感权限 / 更新日期）。原「投放量榜单」与 SimilarWeb·icharts 商店排名接口已停更，2026-12-17 起改用上述可核验口径。
             </div>
             <div class="meta">
                 <span>📅 数据最后更新：<span class="last-updated-label">2026-12-16 19:00 (GMT+8)</span></span>
@@ -6375,7 +6375,7 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
         </div>
         <a class="jump-to-ranking" href="#ad-ranking" onclick="event.preventDefault(); document.getElementById('ad-ranking').scrollIntoView({behavior:'smooth', block:'start'})">
             <span class="jump-icon">📊</span>
-            <span class="jump-text">竞品投放排行榜</span>
+            <span class="jump-text">泰国贷款 App 商店实测榜</span>
             <span class="jump-hint">点击跳转 ↓</span>
         </a>
         <div class="filters" id="app-filters">
@@ -7324,301 +7324,53 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             </div>
         </div>
 
-        <!-- 竞品投放排行榜 -->
-        <div class="ad-ranking-section" id="ad-ranking">
-            <div class="ad-ranking-title">
-                📊 竞品投放排行榜（周更 · 非银排名 · 已剔除传统银行）
-                <span style="display:inline-flex;align-items:center;gap:.3rem;margin-left:.4rem;padding:.12rem .5rem;border-radius:100px;background:#fef3c7;border:1px solid #fde68a;color:#92400e;font-size:.62rem;font-weight:700;white-space:nowrap;vertical-align:middle;">⚠️ AS 基线 11-30 · GP 基线 11-02 · 待核</span>
-                <details style="margin-top:.4rem;"><summary style="cursor:pointer;font-size:.68rem;color:#6b7280;font-weight:600;">复核记录（12-14 / 12-07 / 11-30）</summary><small>更新时间：2026-11-30（数值本轮未改动）· 🆕 2026-12-14 复核（周一）：AS 侧 icharts 泰国 App Store Finance 免费榜（页面标注 Updated 9 December 2026，可读至 #47）取得可核实位次——PROMISE #16、FINNIX #18、EASY สินเชื่อ #25、UCHOOSE #26、A money #43；榜外高变动观察：มินิแคช #2、MoneyThunder #8、CLICX Bank #13、UFUND #14、เงินอุ่นใจ #19、เงินเร็วแฟลช #30、เงินในพริบตา Go #31、SabuyCap #39、Wing #40、Kredivo #42；GP 侧 Apple Marketing Tools RSS 与 storelift 均返回 link dead、SimilarWeb 未取得 → GP 排名沿用 11-02 基线并标「待核」；因 AS 现基线为 11-30 而本次仅取得 12-09 快照（非当日实测），本轮<b>不修改任何排名数值</b>，仅记录可核实位次；15 家名单未增删 · 排名逻辑：剔除银行后重新排序，Finance排名含银行供参考 · 📋 周更 · ✅ 2026-12-07 复核：GP/AS 官方榜单接口（Apple Marketing Tools RSS 返回 link dead）、storelift、SimilarWeb、icharts 均未取得可核实排名，本轮不更新任何排名数值，全部沿用 11-30（AS）/11-02（GP）基线并标「待核」；15 家名单未增删 · ⏮ 2026-11-30 复核：AS 侧取得 App Store 泰国 Finance 免费榜 11-30 实测（storelift，可读至前 43 位），已更新可核实项；GP 侧未取得可核实非银排名、SimilarWeb/icharts 亦未取得，沿用 11-02 基线并标「待核」；15 家名单未增删。🔥 本期榜外高变动：UFUND AS #41→#6（+35 位）、มินิแคช（SONGPHINONG PICO SPEEDY CASH）空降 #7、เงินอุ่นใจ（SMART PICO）#17、เงินเร็วแฟลช（FLASH MONEY）#19、SabuyCap #45（+20）、แรบบิท แคช #46（+11）；ไทยแนนซ์／มีตัง／เงินในพริบตา Go／Kredivo／Loter／KashKade／Wing 未出现在前 43 位，待补全 #44–100 后确认</small></details>
-            </div>
-
-            <div class="ranking-tabs">
-                <button class="ranking-tab active" onclick="switchRankingTab('gp')" id="tab-gp">
-                    <span>🤖</span> Google Play（安卓）
-                    <span class="tab-badge">主战场</span>
-                </button>
-                <button class="ranking-tab" onclick="switchRankingTab('as')" id="tab-as">
-                    <span>🍎</span> App Store（苹果）
-                    <span class="tab-badge">辅助参考</span>
-                </button>
-            </div>
-
-            <div class="ranking-panel active" id="panel-gp">
-                <div class="ranking-table-wrapper">
-                    <table class="ranking-table ranking-table--gp">
-                        <thead>
-                            <tr>
-                                <th>非银#</th>
-                                <th>APP名称</th>
-                                <th>月下载量</th>
-                                <th>投放活跃度</th>
-                                <th>7日趋势</th>
-                                <th>运营商</th>
-                                <th>商店排名<br><small style="font-weight:400;opacity:0.7">非银排名 / Finance排名</small></th>
-                            </tr>
-                        </thead>
-                        <tbody><tr>
-                            <td class="rank-cell top1">1</td>
-                            <td class="app-name-cell">ไทยแนนซ์</td>
-                            <td class="download-cell">~30K</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell up">▲ GP Finance #6 坐上GP非银第一</td>
-                            <td class="company-cell">KT TECHNOLOGIES</td>
-                            <td class="store-rank"><span class="nb-rank">非银#1</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #6 / AS #8)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell top2">2</td>
-                            <td class="app-name-cell">FINNIX</td>
-                            <td class="download-cell">~60K</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell down">▼ GP Finance #13 / AS #24-26 小幅回落，稳居头部</td>
-                            <td class="company-cell">MONIX Co., Ltd. (SCBX)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#2</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #13 / AS #24 ▼)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell top3">3</td>
-                            <td class="app-name-cell">SmartCash</td>
-                            <td class="download-cell">~20K</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell up">▲ GP Finance #8 新晋GP前十 🔥</td>
-                            <td class="company-cell">NEXTBIT TECHNOLOGY</td>
-                            <td class="store-rank"><span class="nb-rank">非银#3</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #8 ▲ 新突破)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">4</td>
-                            <td class="app-name-cell">PROMISE</td>
-                            <td class="download-cell">~30K</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell up">▲ GP #27 / AS #20 稳步上升</td>
-                            <td class="company-cell">Promise Thailand (SMBC)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#4</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #27 / AS #20)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">5</td>
-                            <td class="app-name-cell">UCHOOSE</td>
-                            <td class="download-cell">~20K</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell up">▲ GP #29 / AS #19 持牌消费金融双端上行</td>
-                            <td class="company-cell">Ayudhya Capital Services (Krungsri)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#5</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #29 / AS #19)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">6</td>
-                            <td class="app-name-cell">สินเชื่ออีซี่ (Pico Link)</td>
-                            <td class="download-cell">~12K</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">→ GP #12 稳定</td>
-                            <td class="company-cell">Pico Link CO., LTD</td>
-                            <td class="store-rank"><span class="nb-rank">非银#6</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #12)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">7</td>
-                            <td class="app-name-cell">EASY สินเชื่อ</td>
-                            <td class="download-cell">~10K</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">→ GP #11 / AS #34-35 平稳</td>
-                            <td class="company-cell">NICE PICO Company</td>
-                            <td class="store-rank"><span class="nb-rank">非银#7</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #11 / AS #34-35)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">8</td>
-                            <td class="app-name-cell">A money</td>
-                            <td class="download-cell">~12K</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell down">▼ GP #20 / AS #66 持续下滑</td>
-                            <td class="company-cell">AIRA &amp; AIFUL Public Co.</td>
-                            <td class="store-rank"><span class="nb-rank">非银#8</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #20 / AS #66 ▼)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">9</td>
-                            <td class="app-name-cell">ยืมสบาย</td>
-                            <td class="download-cell">~10K</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell up">▲ GP #14 上升</td>
-                            <td class="company-cell">Skylink Technology</td>
-                            <td class="store-rank"><span class="nb-rank">非银#9</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #14 ▲)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">10</td>
-                            <td class="app-name-cell">Cashai แคชไว</td>
-                            <td class="download-cell">~10K</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">→ GP #15 稳定</td>
-                            <td class="company-cell">Wellin Capital</td>
-                            <td class="store-rank"><span class="nb-rank">非银#10</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #15)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">11</td>
-                            <td class="app-name-cell">ยืมคล่อง</td>
-                            <td class="download-cell">~8K</td>
-                            <td><span class="ad-activity-badge low">低频</span></td>
-                            <td class="trend-cell stable">→ GP #19 稳定</td>
-                            <td class="company-cell">ALPHABYTE TECHNOLOGIES</td>
-                            <td class="store-rank"><span class="nb-rank">非银#11</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #19)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">12</td>
-                            <td class="app-name-cell">สินเชื่อแพสชั่น</td>
-                            <td class="download-cell">~8K</td>
-                            <td><span class="ad-activity-badge low">低频</span></td>
-                            <td class="trend-cell stable">→ GP #23 持续监控</td>
-                            <td class="company-cell">FAST MONEY COMPANY LIMITED</td>
-                            <td class="store-rank"><span class="nb-rank">非银#12</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #23)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">13</td>
-                            <td class="app-name-cell">อุ่นใจแคช</td>
-                            <td class="download-cell">~8K</td>
-                            <td><span class="ad-activity-badge low">低频</span></td>
-                            <td class="trend-cell stable">→ GP #24 扩展监控</td>
-                            <td class="company-cell">QR TECHNOLOGIES</td>
-                            <td class="store-rank"><span class="nb-rank">非银#13</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #24)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">14</td>
-                            <td class="app-name-cell">โปรมันนี่</td>
-                            <td class="download-cell">~8K</td>
-                            <td><span class="ad-activity-badge low">低频</span></td>
-                            <td class="trend-cell stable">→ GP #16 新入GP跟踪</td>
-                            <td class="company-cell">2519 CONSULTI</td>
-                            <td class="store-rank"><span class="nb-rank">非银#14</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #16)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">15</td>
-                            <td class="app-name-cell">กู้เงินง่าย ๆ</td>
-                            <td class="download-cell">—</td>
-                            <td><span class="ad-activity-badge low">低频</span></td>
-                            <td class="trend-cell stable">→ GP #30 新入GP跟踪</td>
-                            <td class="company-cell">PICO-WIMUT FAMILY</td>
-                            <td class="store-rank"><span class="nb-rank">非银#15</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(GP #30)</small></td>
-                        </tr></tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="ranking-panel" id="panel-as">
-                <div class="ranking-table-wrapper">
-                    <table class="ranking-table ranking-table--as">
-                        <thead>
-                            <tr>
-                                <th>非银#</th>
-                                <th>APP名称</th>
-                                <th>投放活跃度</th>
-                                <th>7日趋势</th>
-                                <th>运营商</th>
-                                <th>商店排名<br><small style="font-weight:400;opacity:0.7">非银排名 / Finance排名</small></th>
-                            </tr>
-                        </thead>
-                        <tbody><tr>
-                            <td class="rank-cell top1">1</td>
-                            <td class="app-name-cell">ไทยแนนซ์</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell stable">⚠ AS 免费榜前 43 位未见（基线 #8，待核）</td>
-                            <td class="company-cell">KT TECHNOLOGIES</td>
-                            <td class="store-rank"><span class="nb-rank">非银#1</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS 待核 · 前43未见)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell top2">2</td>
-                            <td class="app-name-cell">MoneyThunder</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell stable">▼ AS #35 大幅回落（基线 #13）</td>
-                            <td class="company-cell">ABACUS DIGITAL (SCBX)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#2</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #35 ▼)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell top3">3</td>
-                            <td class="app-name-cell">มีตัง</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">⚠ AS 前 43 位未见（基线 #18，待核）</td>
-                            <td class="company-cell">P.F.K COMPANY LIMITED</td>
-                            <td class="store-rank"><span class="nb-rank">非银#3</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS 待核 · 前43未见)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">4</td>
-                            <td class="app-name-cell">UCHOOSE</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell up">▼ AS #22 回落（基线 #19）</td>
-                            <td class="company-cell">Ayudhya Capital Services (Krungsri)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#4</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #22 ▼)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">5</td>
-                            <td class="app-name-cell">PROMISE</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell up">▲ AS #18 上行（基线 #20）</td>
-                            <td class="company-cell">Promise Thailand (SMBC)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#5</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #18 ▲)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">6</td>
-                            <td class="app-name-cell">FINNIX</td>
-                            <td><span class="ad-activity-badge high">高频</span></td>
-                            <td class="trend-cell down">→ AS #25 持稳</td>
-                            <td class="company-cell">MONIX Company Limited (SCBX)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#6</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #25 =)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">7</td>
-                            <td class="app-name-cell">เงินในพริบตา Go</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">⚠ AS 前 43 位未见（基线 #23，待核）</td>
-                            <td class="company-cell">JS MONEY UTTARADIT PICO PLUS</td>
-                            <td class="store-rank"><span class="nb-rank">非银#7</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS 待核 · 前43未见)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">8</td>
-                            <td class="app-name-cell">SabaideeCash</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell return">→ AS #32 区间内持稳</td>
-                            <td class="company-cell">POOLSUK PLUS COMPANY LIMITED</td>
-                            <td class="store-rank"><span class="nb-rank">非银#8</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #32 =)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">9</td>
-                            <td class="app-name-cell">Umay+ Application</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">→ AS #34 持稳</td>
-                            <td class="company-cell">EASY BUY Public Co.</td>
-                            <td class="store-rank"><span class="nb-rank">非银#9</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #34 =)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">10</td>
-                            <td class="app-name-cell">EASY สินเชื่อ</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">▼ AS #41 回落（基线 #34-35）</td>
-                            <td class="company-cell">NICE PICO Company</td>
-                            <td class="store-rank"><span class="nb-rank">非银#10</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #41 ▼)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">11</td>
-                            <td class="app-name-cell">Kredivo</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">⚠ AS 前 43 位未见（基线 #36，待核）</td>
-                            <td class="company-cell">Kredivo (Thailand)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#11</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS 待核 · 前43未见)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">12</td>
-                            <td class="app-name-cell">UFUND</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell down">▲▲ AS #6 暴涨 +35 位（基线 #41）🔥</td>
-                            <td class="company-cell">UFUN CAPITAL COMPANY LIMITED</td>
-                            <td class="store-rank"><span class="nb-rank">非银#12</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS Finance #6 ▲▲)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">13</td>
-                            <td class="app-name-cell">Loter เงินกู้</td>
-                            <td><span class="ad-activity-badge low">低频</span></td>
-                            <td class="trend-cell stable">⚠ AS 前 43 位未见（基线 #42，待核）</td>
-                            <td class="company-cell">PICO YODSAP 888</td>
-                            <td class="store-rank"><span class="nb-rank">非银#13</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS 待核 · 前43未见)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">14</td>
-                            <td class="app-name-cell">KashKade</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell up">⚠ AS 前 43 位未见（基线 #40，待核）</td>
-                            <td class="company-cell">SARAVANA COMPANY LIMITED</td>
-                            <td class="store-rank"><span class="nb-rank">非银#14</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS 待核 · 前43未见)</small></td>
-                        </tr><tr>
-                            <td class="rank-cell">15</td>
-                            <td class="app-name-cell">Wing สินเชื่อสะดวกสบาย</td>
-                            <td><span class="ad-activity-badge medium">中频</span></td>
-                            <td class="trend-cell stable">⚠ AS 前 43 位未见（基线 #31-32，待核）</td>
-                            <td class="company-cell">Wing Money (yocash)</td>
-                            <td class="store-rank"><span class="nb-rank">非银#15</span> <small style="color:var(--text-tertiary);font-size:0.7rem">(AS 待核 · 前43未见)</small></td>
-                        </tr></tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="ad-alert-box">
-                <b>📋 本周异动预警（2026-11-02 · 周更 · 交叉验证源：SimilarWeb 10/29 + Appfigures GP 快照 + icharts 10/25）</b>
-                <ul>
-                    <li><b>🔴 SmartCash 新晋 GP Finance 前十</b>：Appfigures GP 快照显示其升至 <b>GP Finance #8</b>（非银#3），NEXTBIT TECHNOLOGY 运营，为本周 GP 端最大黑马，投放活跃，需重点跟踪其增长策略</li>
-                    <li><b>📈 ไทยแนนซ์ 登顶 GP 非银第一</b>：GP Finance 升至 <b>#6</b>（AS #8 同步稳定），KT TECHNOLOGIES 双端领军，连续上榜</li>
-                    <li><b>📉 FINNIX 小幅回落</b>：GP Finance #13 / AS #24-26，对比上期 (AS #16) 略降，但累计<b>350万+下载</b>，仍是头部重量级玩家。MONIX (SCBX)</li>
-                    <li><b>🔴 GP Finance 榜大量非银借贷APP齐上榜</b>：本周 Google Play 泰国财务榜出现密集本土 Pico/消费信贷 APP（Pico Link #12、EASY #11、ยืมสบาย #14、Cashai #15、โปรมันนี่ #16 等），反映本土借贷APP线上获客投放集中度上升，竞争加剧</li>
-                    <li><b>▼ A money / UFUND 续滑</b>：A money AS Finance 跌至 <b>#66</b>（GP #20），AIRA &amp; AIFUL；UFUND AS <b>#41</b>（UFUN CAPITAL）均持续下行</li>
-                    <li><b>🔄 AS 端新晋 &amp; 回升</b>：KashKade 新入 TOP15（AS #40，SARAVANA）；Wing (AS #31-32)、SabaideeCash (AS #21-33) 回升</li>
-                    <li><b>⚠️ 监管持续收紧</b>：BoT 与 DES 持续推进无授权借贷 App 下架与"先转账后放款"诈骗App打击，官方强化「เช็คแอปเงินกู้ / Check App」查验牌照，合规持牌 APP 竞争优势扩大，灰产出清加速</li>
-                    <li><b>🏪 生态与竞合</b>：虚拟银行（Ascend Bank 等）推进提速，叠加银行系钱包做强 BNPL/现金贷模块（TrueMoney/ShopeePay/LINE BK），非银借贷 APP 线上获客与投放成本压力加大</li>
-                </ul>
-            </div>
-        </div>
+        <!-- RANKING:START -->
+<div class="ad-ranking-section" id="ad-ranking">
+  <div class="ad-ranking-title">
+    📊 泰国贷款 App 商店实测榜
+    <span style="display:inline-flex;align-items:center;gap:.3rem;margin-left:.4rem;padding:.12rem .5rem;border-radius:100px;background:#dcfce7;border:1px solid #bbf7d0;color:#166534;font-size:.62rem;font-weight:700;white-space:nowrap;vertical-align:middle;">✅ 官方商店快照 2026-12-17 16:00</span>
+  </div>
+  <div style="margin:0 0 .6rem;padding:.55rem .8rem;border-radius:10px;background:var(--bg-secondary);font-size:.72rem;line-height:1.7;color:var(--text-secondary)">
+    泰国 GP 在监控 <b>108</b> 个贷款 App · 在架 <b>81</b> / 下架 <b>27</b> · 30 日在架 78 → 81（+3）<br>
+    App Store 在监控 <b>44</b> 个 · 在架 <b>26</b> / 下架 <b>18</b> · 快照 2026-12-17 15:45
+  </div>
+  <div class="ranking-tabs">
+    <button class="ranking-tab active" onclick="switchRankingTab('gp')" id="tab-gp">
+      <span>🤖</span> Google Play（安卓） <span class="tab-badge">主战场</span>
+    </button>
+    <button class="ranking-tab" onclick="switchRankingTab('as')" id="tab-as">
+      <span>🍎</span> App Store（苹果） <span class="tab-badge">辅助参考</span>
+    </button>
+  </div>
+  <div class="ranking-panel active" id="panel-gp">
+    <div class="ranking-table-wrapper">
+      <table class="ranking-table ranking-table--gp">
+        <thead>
+          <tr>
+            <th>#</th><th>APP 名称</th><th>累计安装</th><th>评分</th><th>评价数</th><th>最近更新</th><th>敏感权限</th>
+          </tr>
+        </thead>
+        <tbody><tr> <td class="rank-cell top1">1</td> <td class="app-name-cell">⭐ ฟินนิกซ์: อนุมัติไวสุดใน 5 วิ</td> <td class="download-cell">10,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.80</td> <td style="font-variant-numeric:tabular-nums">50,800</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-03</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell top2">2</td> <td class="app-name-cell">MoneyThunder กู้เงินถูกกฎหมาย</td> <td class="download-cell">5,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.76</td> <td style="font-variant-numeric:tabular-nums">71,093</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-02</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell top3">3</td> <td class="app-name-cell">⭐ A money</td> <td class="download-cell">5,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.42</td> <td style="font-variant-numeric:tabular-nums">4,446</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-10</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 麦克风/相机/位置 +1</td> </tr><tr> <td class="rank-cell">4</td> <td class="app-name-cell">⭐ สินเชื่ออีซี่</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.36</td> <td style="font-variant-numeric:tabular-nums">14,587</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-07</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">5</td> <td class="app-name-cell">⭐ ยืมคล่อง - กู้เงินถูกกฎหมาย</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.72</td> <td style="font-variant-numeric:tabular-nums">12,228</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-14</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">6</td> <td class="app-name-cell">⭐ EASY สินเชื่อ-กู้เงินถูกกฎหมาย</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.30</td> <td style="font-variant-numeric:tabular-nums">11,309</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-06-15</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">7</td> <td class="app-name-cell">เงินบิน-สินเชื่อที่สะดวก</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.51</td> <td style="font-variant-numeric:tabular-nums">9,964</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-09-04</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 相机/手机/短信 +1</td> </tr><tr> <td class="rank-cell">8</td> <td class="app-name-cell">⭐ กู้เงินง่าย ๆ-เงินด่วน รู้ผลไว</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.53</td> <td style="font-variant-numeric:tabular-nums">9,722</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-08-08</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 相机/手机/短信 +1</td> </tr><tr> <td class="rank-cell">9</td> <td class="app-name-cell">⭐ ไทยแนนซ์</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.75</td> <td style="font-variant-numeric:tabular-nums">9,264</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-27</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">10</td> <td class="app-name-cell">⭐ PROMISE สินเชื่อส่วนบุคคล</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.83</td> <td style="font-variant-numeric:tabular-nums">5,770</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-06</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">11</td> <td class="app-name-cell">ติดใจ โดย เงินติดล้อ</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.62</td> <td style="font-variant-numeric:tabular-nums">5,439</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-10-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">3 项 · 相机/位置/Wi-Fi 网络连接信息</td> </tr><tr> <td class="rank-cell">12</td> <td class="app-name-cell">แรบบิท แคช</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">3.09</td> <td style="font-variant-numeric:tabular-nums">3,783</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">13</td> <td class="app-name-cell">CardX</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">3.96</td> <td style="font-variant-numeric:tabular-nums">2,048</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-05</td> <td style="font-size:.7rem;color:var(--text-secondary)">7 项 · 手机/存储/相机 +4</td> </tr><tr> <td class="rank-cell">14</td> <td class="app-name-cell">Good Money by GSB</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.15</td> <td style="font-variant-numeric:tabular-nums">1,633</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-05</td> <td style="font-size:.7rem;color:var(--text-secondary)">7 项 · 手机/存储/相机 +4</td> </tr><tr> <td class="rank-cell">15</td> <td class="app-name-cell">⭐ อุ่นใจแคช: กู้เงินถูกกฎหมาย</td> <td class="download-cell">500,000+</td> <td style="font-variant-numeric:tabular-nums">4.53</td> <td style="font-variant-numeric:tabular-nums">4,518</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="ranking-panel" id="panel-as">
+    <div class="ranking-table-wrapper">
+      <table class="ranking-table ranking-table--as">
+        <thead>
+          <tr>
+            <th>#</th><th>APP 名称</th><th>评分</th><th>评价数</th><th>最近更新</th><th>开发者</th>
+          </tr>
+        </thead>
+        <tbody><tr> <td class="rank-cell top1">1</td> <td class="app-name-cell">⭐ ฟินนิกซ์: อนุมัติไวสุดใน 5 วิ</td> <td style="font-variant-numeric:tabular-nums">4.82</td> <td style="font-variant-numeric:tabular-nums">175,735</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-03</td> <td class="company-cell">MONIX Company Limited.</td> </tr><tr> <td class="rank-cell top2">2</td> <td class="app-name-cell">MoneyThunder กู้เงินถูกกฎหมาย</td> <td style="font-variant-numeric:tabular-nums">4.72</td> <td style="font-variant-numeric:tabular-nums">70,401</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-08</td> <td class="company-cell">ABACUS DIGITAL COMPANY LIM…</td> </tr><tr> <td class="rank-cell top3">3</td> <td class="app-name-cell">Wing สินเชื่อสะดวกสบาย</td> <td style="font-variant-numeric:tabular-nums">4.58</td> <td style="font-variant-numeric:tabular-nums">56,053</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-04</td> <td class="company-cell">yocash</td> </tr><tr> <td class="rank-cell">4</td> <td class="app-name-cell">⭐ PROMISE สินเชื่อส่วนบุคคล</td> <td style="font-variant-numeric:tabular-nums">4.84</td> <td style="font-variant-numeric:tabular-nums">54,909</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-11</td> <td class="company-cell">Promise Thailand</td> </tr><tr> <td class="rank-cell">5</td> <td class="app-name-cell">⭐ EASYสินเชื่อ</td> <td style="font-variant-numeric:tabular-nums">4.64</td> <td style="font-variant-numeric:tabular-nums">42,256</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-07</td> <td class="company-cell">NICE PICO COMPANY LIMITED</td> </tr><tr> <td class="rank-cell">6</td> <td class="app-name-cell">เงินมั่นใจ-สินเชื่อที่ปลอดภัย</td> <td style="font-variant-numeric:tabular-nums">4.66</td> <td style="font-variant-numeric:tabular-nums">22,770</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-09</td> <td class="company-cell">AEKNAKORNPICO COMPANY LIMI…</td> </tr><tr> <td class="rank-cell">7</td> <td class="app-name-cell">PAYPAYA กู้เงินถูกกฎหมาย</td> <td style="font-variant-numeric:tabular-nums">4.74</td> <td style="font-variant-numeric:tabular-nums">12,381</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-01</td> <td class="company-cell">Akulaku X Company Limited</td> </tr><tr> <td class="rank-cell">8</td> <td class="app-name-cell">Wealth สินเชื่ออัจฉริยะ</td> <td style="font-variant-numeric:tabular-nums">4.57</td> <td style="font-variant-numeric:tabular-nums">5,628</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-06-29</td> <td class="company-cell">SIWAWET 2018 LIMITED PARTN…</td> </tr><tr> <td class="rank-cell">9</td> <td class="app-name-cell">คล่องมือ</td> <td style="font-variant-numeric:tabular-nums">4.84</td> <td style="font-variant-numeric:tabular-nums">4,469</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-04</td> <td class="company-cell">RAINBOW PICO COMPANY LIMIT…</td> </tr><tr> <td class="rank-cell">10</td> <td class="app-name-cell">TrustBaht</td> <td style="font-variant-numeric:tabular-nums">4.69</td> <td style="font-variant-numeric:tabular-nums">4,081</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-04</td> <td class="company-cell">AEKPICO LEASING COMPANY LI…</td> </tr><tr> <td class="rank-cell">11</td> <td class="app-name-cell">มินิแคช (MiniCash)</td> <td style="font-variant-numeric:tabular-nums">4.73</td> <td style="font-variant-numeric:tabular-nums">3,944</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-06</td> <td class="company-cell">SONGPHINONG PICO SPEEDY CA…</td> </tr><tr> <td class="rank-cell">12</td> <td class="app-name-cell">แรบบิท แคช</td> <td style="font-variant-numeric:tabular-nums">2.64</td> <td style="font-variant-numeric:tabular-nums">2,221</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-02</td> <td class="company-cell">Rabbit Cash Co., Ltd.</td> </tr><tr> <td class="rank-cell">13</td> <td class="app-name-cell">CardX</td> <td style="font-variant-numeric:tabular-nums">2.62</td> <td style="font-variant-numeric:tabular-nums">1,999</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-06</td> <td class="company-cell">CARD X COMPANY LIMITED</td> </tr><tr> <td class="rank-cell">14</td> <td class="app-name-cell">Siam DL</td> <td style="font-variant-numeric:tabular-nums">4.05</td> <td style="font-variant-numeric:tabular-nums">1,198</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-10</td> <td class="company-cell">Siam Digital Lending Co Lt…</td> </tr><tr> <td class="rank-cell">15</td> <td class="app-name-cell">finfin-money</td> <td style="font-variant-numeric:tabular-nums">2.70</td> <td style="font-variant-numeric:tabular-nums">916</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-09-25</td> <td class="company-cell">Fin Tanjai Group Co., Ltd.</td> </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div style="margin:.7rem 0 0;padding:.7rem .85rem;border-radius:10px;background:#f0f9ff;border:1px solid #bae6fd;color:#075985;font-size:.72rem;line-height:1.75">
+    <b>口径：</b>数据源 <a href='https://97lejian.com/#monitor' target='_blank' rel='noopener' style='color:inherit;text-decoration:underline'>97lejian.com 开放数据</a>（Google Play / App Store 官方商店逐包快照）。GP 榜按<b>累计安装量</b>降序、同量按评价数降序取在架 Top 15；AS 榜按<b>评价数</b>降序取在架 Top 15（App Store 不公开安装量）。⭐ = 原 15 家关注名单。<br>⚠️ 原榜的「投放活跃度 / 7 日趋势 / 商店排名」依赖 SimilarWeb、Appfigures、icharts 等第三方估算，接口已失效且不可复核，本轮<b>不再展示</b>，改用官方商店可核验字段（安装量 / 评分 / 评价数 / 更新日期 / 敏感权限）。<br>⭐ 关注名单中未进 GP Top15：SmartCash（在架 · 安装 50万+）、ยืมสบาย（在架 · 安装 50万+）、โปรมันนี่（已下架 · 安装 10万+）、Cashai（在架 · 安装 10万+）<br>❓ 97lejian 泰国库（GP+AS）未收录：UCHOOSE、สินเชื่อแพสชั่น
+  </div>
+</div>
+<!-- RANKING:END -->
 
 <!-- 扩展监控列表（AI 推荐） -->
         <div class="app-expansion-list">
@@ -7928,6 +7680,16 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
     bindFilters('#module-global');
     bindFilters('#module-app');
 })();
+
+/* 竞品榜单双端切换（2026-12-17 修复：该函数此前只存在于源文件，CLEAN_JS 里没有，线上点击无效） */
+function switchRankingTab(store) {
+    document.querySelectorAll('.ranking-tab').forEach(function(t){ t.classList.remove('active'); });
+    document.querySelectorAll('.ranking-panel').forEach(function(p){ p.classList.remove('active'); });
+    var tb = document.getElementById('tab-' + store);
+    var pn = document.getElementById('panel-' + store);
+    if (tb) tb.classList.add('active');
+    if (pn) pn.classList.add('active');
+}
 </script>
 
 <script>
