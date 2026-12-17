@@ -186,6 +186,13 @@ a{color:#333}
 @media (max-width: 768px) {
     }
 
+
+/* ── 归档标识（2026-12-17）：区分「每日更新」板块与改版前历史归档板块 ── */
+.archive-tag{display:inline-flex;align-items:center;gap:.3rem;margin-left:auto;font-size:.66rem;font-weight:600;color:#92400e;background:#fef3c7;border:1px solid #fde68a;border-radius:100px;padding:.16rem .55rem;white-space:nowrap}
+.section-archive .section-title{color:var(--text2)}
+.section-archive .section-count{background:#fff7ed;border-color:#fed7aa;color:#9a3412}
+.archive-notice{margin:0 0 1rem;padding:.7rem .9rem;border-radius:12px;background:#f0f9ff;border:1px solid #bae6fd;color:#075985;font-size:.74rem;line-height:1.65}
+.archive-notice b{color:#0c4a6e}
 </style>
 </head>
 <body>
@@ -201,6 +208,7 @@ a{color:#333}
 <span class="update-time">🕐 2026.12.16 19:30 UTC+8 · Daily Brief</span>
 </div>
 </header>
+<div class="archive-notice"><b>更新范围说明：</b>本页每日更新「最新政策动态 / 最新Crypto·Web3监管 / 最新品牌动态 / 最新市场数据」四个板块（顶部时间为最近一次更新）；标有 <b>历史归档</b> 的板块为改版前存量内容，已停止追加，仅作检索参考。</div>
 
 <nav class="tabs">
 <div class="tabs-inner">
@@ -249,11 +257,12 @@ a{color:#333}
 </div>
 </div>
 
-<section class="section">
+<section class="section section-archive">
 <div class="section-header">
 <div class="section-icon insight">⚡</div>
-<h2 class="section-title">今日关键信号</h2>
-<span class="section-count">337条</span>
+<h2 class="section-title">关键信号 · 历史精选</h2>
+<span class="section-count">截至 2026.11.24</span>
+<span class="archive-tag">历史归档</span>
 </div>
 <div class="highlight-bar">
 <div class="highlight-item">
@@ -2598,11 +2607,12 @@ a{color:#333}
 </div>
 </div>
 </section>
-<section class="section">
+<section class="section section-archive">
 <div class="section-header">
 <div class="section-icon policy">🏛️</div>
 <h2 class="section-title">政策法规</h2>
-<span class="section-count">135条</span>
+<span class="section-count">截至 2026.11</span>
+<span class="archive-tag">历史归档</span>
 </div>
 <div class="cards-grid">
 
@@ -4291,11 +4301,12 @@ a{color:#333}
 </div>
 </div>
 </section>
-<section class="section">
+<section class="section section-archive">
 <div class="section-header">
 <div class="section-icon crypto">🔗</div>
 <h2 class="section-title">Crypto / Web3</h2>
-<span class="section-count">82条</span>
+<span class="section-count">截至 2026.11</span>
+<span class="archive-tag">历史归档</span>
 </div>
 <div class="cards-grid">
 
@@ -5358,11 +5369,12 @@ a{color:#333}
 </div>
 </div>
 </section>
-<section class="section">
+<section class="section section-archive">
 <div class="section-header">
 <div class="section-icon brand">🏢</div>
 <h2 class="section-title">品牌动态</h2>
-<span class="section-count">110条</span>
+<span class="section-count">截至 2026.11</span>
+<span class="archive-tag">历史归档</span>
 </div>
 <div class="cards-grid">
 
@@ -6537,11 +6549,12 @@ a{color:#333}
 </div>
 </div>
 </section>
-<section class="section">
+<section class="section section-archive">
 <div class="section-header">
 <div class="section-icon market">📈</div>
 <h2 class="section-title">市场数据</h2>
-<span class="section-count">75条</span>
+<span class="section-count">截至 2026.11</span>
+<span class="archive-tag">历史归档</span>
 </div>
 <div class="cards-grid">
 
