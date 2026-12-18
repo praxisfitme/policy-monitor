@@ -139,12 +139,12 @@ a{color:#333}
 @media (max-width: 768px) {
     }
 
-/* ── Bottom Navigation v2 ── */
-.bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: #0b0f1a; border-top: 1px solid var(--border); display: flex; justify-content: space-around; padding: 8px 0; padding-bottom: max(8px, env(safe-area-inset-bottom)); z-index: 100; }
-.nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #94a3b8; font-size: 0.6rem; font-weight: 500; padding: 4px 12px; border-radius: 12px; transition: color 0.2s, background 0.2s; }
+/* ── Bottom Nav（统一版 2026-12-18 · 4 页同款；改动需同步 rebuild_page.py / post_process_v2.py / template_raw.html） ── */
+.bottom-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 430px; background: #fff; border-top: 1px solid #e5e7eb; box-shadow: 0 -2px 10px rgba(0,0,0,0.05); display: flex; justify-content: space-around; align-items: center; padding: 8px 0; padding-bottom: max(8px, env(safe-area-inset-bottom)); z-index: 1000; }
+.nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #64748b; font-size: 10px; font-weight: 500; line-height: 1.2; padding: 4px 12px; border-radius: 12px; transition: color 0.2s, background 0.2s; }
 .nav-item.active { color: #f97316; background: rgba(249,115,22,0.12); }
-.nav-icon { font-size: 1.2rem; }
-@media (min-width: 768px) { body { max-width: 430px; margin: 0 auto; } .bottom-nav { max-width: 430px; left: 50%; transform: translateX(-50%); } }
+.nav-icon { font-size: 19px; line-height: 1; }
+@media (min-width: 768px) { body { max-width: 430px; margin: 0 auto; } }
 
 .feedback-modal textarea:focus { border-color: var(--accent-blue, var(--accent, #3b82f6)); box-shadow: 0 0 0 3px rgba(59,130,246,0.15); }
 .feedback-modal textarea::placeholder { color: var(--text-muted, #64748b); }
