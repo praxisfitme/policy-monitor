@@ -504,47 +504,11 @@ table { width: 100%; border-collapse: collapse; }
 .op-badge.buy { background: var(--gain-bg); color: var(--gain); }
 .op-badge.no { background: var(--loss-bg); color: var(--loss); }
 
-/* ===== Bottom Nav ===== */
-.bottom-nav {
-  position: fixed;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  max-width: 430px;
-  z-index: 1000;
-  background: rgba(255,255,255,0.88);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-top: 1px solid #e5e7eb;
-  display: flex;
-  padding: 6px 0 env(safe-area-inset-bottom, 6px);
-  box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
-}
-.nav-item {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-  padding: 6px 0;
-  font-size: 10px;
-  color: var(--text-muted);
-  transition: color 0.2s;
-}
-.nav-item:active { transform: scale(0.98); }
-.nav-item .nav-icon {
-  font-size: 20px;
-  line-height: 1;
-}
-.nav-item.active {
-  color: var(--primary);
-}
-.nav-item.active .nav-icon-wrap {
-  background: var(--primary-light);
-  border-radius: 10px;
-  padding: 4px 12px;
-}
+/* ── Bottom Nav（统一版 2026-12-18 · 4 页同款；改动需同步 rebuild_page.py / post_process_v2.py / template_raw.html） ── */
+.bottom-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 430px; background: #fff; border-top: 1px solid #e5e7eb; box-shadow: 0 -2px 10px rgba(0,0,0,0.05); display: flex; justify-content: space-around; align-items: center; padding: 8px 0; padding-bottom: max(8px, env(safe-area-inset-bottom)); z-index: 1000; }
+.nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #64748b; font-size: 10px; font-weight: 500; line-height: 1.2; padding: 4px 12px; border-radius: 12px; transition: color 0.2s, background 0.2s; }
+.nav-item.active { color: #6366f1; background: rgba(99,102,241,0.12); }
+.nav-icon { font-size: 19px; line-height: 1; }
 
 /* ===== Cleared Badge ===== */
 .cleared-badge {
@@ -772,19 +736,19 @@ table { width: 100%; border-collapse: collapse; }
 <!-- ===== Bottom Navigation ===== -->
 <nav class="bottom-nav">
   <a href="/" class="nav-item">
-    <div class="nav-icon-wrap"><span class="nav-icon">🏠</span></div>
+    <span class="nav-icon">🏠</span>
     <span>首页</span>
   </a>
   <a href="/payment-intel/" class="nav-item">
-    <div class="nav-icon-wrap"><span class="nav-icon">💳</span></div>
+    <span class="nav-icon">💳</span>
     <span>支付</span>
   </a>
   <a href="/policy-monitor/" class="nav-item">
-    <div class="nav-icon-wrap"><span class="nav-icon">🛡️</span></div>
+    <span class="nav-icon">🛡️</span>
     <span>政策</span>
   </a>
   <a href="/stock-dash/" class="nav-item active">
-    <div class="nav-icon-wrap"><span class="nav-icon">📈</span></div>
+    <span class="nav-icon">📈</span>
     <span>股市</span>
   </a>
 </nav>
