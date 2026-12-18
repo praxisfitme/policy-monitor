@@ -7,7 +7,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <title>PraxisFit — 全球金融科技监控中枢</title>
-    <meta name="description" content="跨境支付情报、泰国金融监管、全球股市行情，每日 19:00 自动更新">
+    <meta name="description" content="跨境支付情报、泰国金融监管、全球股市行情，每日自动更新推送">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
     <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
     <style>
@@ -65,11 +65,12 @@
 
         .footnote { margin: 0 20px 8px; font-size: 0.66rem; color: var(--text-tertiary); line-height: 1.7; }
 
-        .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: var(--card); border-top: 1px solid var(--border); display: flex; justify-content: space-around; padding: 8px 0; padding-bottom: max(8px, env(safe-area-inset-bottom)); z-index: 100; }
-        .nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: var(--text-tertiary); font-size: 0.6rem; font-weight: 500; padding: 4px 12px; border-radius: 12px; transition: color 0.2s, background 0.2s; }
-        .nav-item.active { color: #4d7c0f; background: var(--accent-green-light); }
-        .nav-icon { font-size: 1.2rem; }
-        @media (min-width: 768px) { body { max-width: 430px; margin: 0 auto; } .bottom-nav { max-width: 430px; left: 50%; transform: translateX(-50%); } }
+        /* ── Bottom Nav（统一版 2026-12-18 · 4 页同款；改动需同步 rebuild_page.py / post_process_v2.py / template_raw.html） ── */
+        .bottom-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 430px; background: #fff; border-top: 1px solid #e5e7eb; box-shadow: 0 -2px 10px rgba(0,0,0,0.05); display: flex; justify-content: space-around; align-items: center; padding: 8px 0; padding-bottom: max(8px, env(safe-area-inset-bottom)); z-index: 1000; }
+        .nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #64748b; font-size: 10px; font-weight: 500; line-height: 1.2; padding: 4px 12px; border-radius: 12px; transition: color 0.2s, background 0.2s; }
+        .nav-item.active { color: #4d7c0f; background: rgba(77,124,15,0.12); }
+        .nav-icon { font-size: 19px; line-height: 1; }
+        @media (min-width: 768px) { body { max-width: 430px; margin: 0 auto; } }
     </style>
 </head>
 <body>
@@ -83,7 +84,7 @@
     <div class="status-bar">
         <div class="status-left">
             <h2>今日监控</h2>
-            <p>3 个面板 · 每日 19:00 自动更新</p>
+            <p>3 个面板 · 每日自动更新推送</p>
         </div>
         <div class="status-right">
             <span class="status-count" id="stat-fresh">—</span>
@@ -147,7 +148,7 @@
         </div>
     </div>
 
-    <div class="footnote">数据每日 19:00 自动采集与更新 · 面板内容由自动监控生成，仅供内部参考</div>
+    <div class="footnote">数据每日自动采集与更新 · 面板内容由自动监控生成，仅供内部参考</div>
 
     <nav class="bottom-nav">
         <a href="/" class="nav-item active"><span class="nav-icon">🏠</span><span>首页</span></a>
