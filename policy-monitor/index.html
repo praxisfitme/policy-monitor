@@ -738,7 +738,7 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             </div>
             <div class="meta">
                 <span>📅 数据最后更新：<span class="last-updated-label">2026-12-18 09:00 (GMT+8)</span></span>
-                <span>🤖 自动更新：每日 09:30 / 19:00</span>
+                <span>🤖 自动更新：每日 09:00</span>
                 <span>📊 监控范围：泰国央行(BoT)、SEC、财政部、OCPB、NCB、SAM</span>
             </div>
         </div>
@@ -2561,7 +2561,7 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             </div>
         </div>
         <div class="footer-note">
-            <strong>追踪说明：</strong>每日 09:30 (GMT+8) 自动抓取泰国央行(BoT)、财政部、OCPB、NCB 官方渠道。示例数据仅供参考，实际监控以官方公告为准。
+            <strong>追踪说明：</strong>每日 09:00 (GMT+8) 自动抓取泰国央行(BoT)、财政部、OCPB、NCB 官方渠道。示例数据仅供参考，实际监控以官方公告为准。
         </div>
     </div>
 </div>
@@ -2582,7 +2582,7 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             </div>
             <div class="meta">
                 <span>📅 数据最后更新：<span class="last-updated-label">2026-12-18 09:00 (GMT+8)</span></span>
-                <span>🤖 自动更新：每日 09:30</span>
+                <span>🤖 自动更新：每日 09:00</span>
                 <span>🌍 覆盖：东南亚 / 拉美 / 非洲 / 南亚 / 跨市场</span>
             </div>
         </div>
@@ -6410,7 +6410,7 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             <strong>🔔 本次更新 (2026-10-05 19:00 周度深度回溯)：</strong>
             覆盖 2026-09-28 ~ 10-05 全周 7 天，二手聚合源广度回溯（泰语/英文/中文出海媒体 + OJK/SBV/SEC/CNBV/BCB/CBN/CBK + Google Play/App Store）。<strong>TH 模块新增 2 条：</strong>① BoT 正式发布 Nano Finance 监管公告——D/E≤7倍、单笔≤10万泰铢、利率≤36%（Royal Gazette，2 源 verified）；② 财政部 FPO：高利贷转贷 50,980 人/18 亿泰铢里程碑 + Pico Finance 达 1,148 家覆盖 75 府/484 万账户/470 亿泰铢（3 源 verified）。<strong>Global 模块新增 2 条：</strong>① 🇮🇩 OJK 系统性强化 P2P 借贷+BNPL 监管框架：POJK 40/2024 经济利益上限+POJK 32/2025 BNPL 风控+POJK 8/2026 交易数据报告（3 源 verified）；② 🇮🇩 OJK 对 iGrow/KoinP2P/Akseleran 设定差异化监管状态（2 源 verified）。<strong>APP 模块新增 1 条：</strong>MoneyThunder 获 The Digital Banker Digital CX Awards 2024 "最佳借贷数字体验"大奖（3 源 verified）。<strong>统计：</strong>TH 67→69、Global 126→128、APP 44→45。
             <strong>标签说明：</strong> ✅ 3源交叉验证 = Bloomberg/Reuters/当地权威媒体等 3+ 来源确认； ⚠ 未交叉认证 = 来源有限（1-2 个媒体），有待更多独立来源验证，建议交叉核验后再决策。<br>
-            示例数据截至 2026-10-05，每日 09:30 / 19:00 (GMT+8) 自动更新，周日 19:00 执行周度深度回溯。
+            示例数据截至 2026-10-05，每日 09:00 (GMT+8) 自动更新，周日 09:00 执行周度深度回溯。
         </div>
     </div>
 </div>
@@ -6431,34 +6431,320 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             </div>
             <div class="meta">
                 <span>📅 数据最后更新：<span class="last-updated-label">2026-12-18 09:00 (GMT+8)</span></span>
-                <span>🤖 自动更新：每日 09:30 / 19:00</span>
+                <span>🤖 自动更新：每日 09:00</span>
                 <span>📱 监控范围：APP 投放 / 客户投诉 / 社媒 / 监管 / 风险信号 / 经营主体异动</span>
             </div>
         </div>
     </div>
     <div class="container">
-        <div class="tabs" id="app-tabs">
-            <div class="tab active" data-tab="all">全部信号</div>
-            <div class="tab" data-tab="complaint">客户投诉</div>
-            <div class="tab" data-tab="social">社媒讨论</div>
-            <div class="tab" data-tab="regulatory">监管政策</div>
-            <div class="tab" data-tab="warning">风险预警</div>
-            <div class="tab" data-tab="baseline">基础档案</div>
+<div class="app-overview">
+            <div class="app-overview-title">
+                <span class="collapsible-header" onclick="var c=this.parentElement.nextElementSibling;c.classList.toggle('collapsed');this.parentElement.querySelector('.collapsible-toggle').textContent=c.classList.contains('collapsed')?'展开':'收拢'">
+                    📱 头部借贷 APP 概况
+                    <small>来源：可靠渠道投放量榜单；每日更新素材/广告创意数；另有 5 家 GP 异动 App 已补充建档</small>
+                </span>
+                <button class="collapsible-toggle" onclick="var c=this.parentElement.nextElementSibling;c.classList.toggle('collapsed');this.textContent=c.classList.contains('collapsed')?'展开':'收拢'">收拢</button>
+            </div>
+            <div class="app-grid collapsible-content">
+
+                <div class="app-card" data-app="ไทยแบงค์">
+                    <div class="app-card-header">
+                        <span class="app-rank top1">1</span>
+                        <span class="app-name">ไทยแบงค์</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">32,727</span>
+                        <span class="app-stat-delta down">▼ 1,912</span>
+                        <span class="app-stat-delta flat">-5.5%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>第1期还款95%含套餐费53% · 借1,700还2,890 (1.2x-1.8x) · 最高THB 2,100 · 2期</div>
+                </div>
+
+                <div class="app-card" data-app="ALPHABYTE">
+                    <div class="app-card-header">
+                        <span class="app-rank top2">2</span>
+                        <span class="app-name">ALPHABYTE</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">25,957</span>
+                        <span class="app-stat-delta up">▲ 562</span>
+                        <span class="app-stat-delta flat">+2.2%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>含隐藏服务费 + E-new 费用 · 最低/最高 THB 5,000 · 90-180 天</div>
+                </div>
+
+                <div class="app-card" data-app="FINNIX-循环贷">
+                    <div class="app-card-header">
+                        <span class="app-rank top3">3</span>
+                        <span class="app-name">FINNIX-循环贷</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">18,468</span>
+                        <span class="app-stat-delta up">▲ 2,407</span>
+                        <span class="app-stat-delta flat">+15.0%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>栏目未披露（待 App Store / 应用内核算）</div>
+                </div>
+
+                <div class="app-card" data-app="Pico Link">
+                    <div class="app-card-header">
+                        <span class="app-rank">4</span>
+                        <span class="app-name">Pico Link</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">17,706</span>
+                        <span class="app-stat-delta down">▼ 3,508</span>
+                        <span class="app-stat-delta flat">-16.5%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>借 1,000 还 1,600，每 14 天（约 60% 周期利率） · 最低 THB 1,000</div>
+                </div>
+
+                <div class="app-card" data-app="Promise(循环贷)">
+                    <div class="app-card-header">
+                        <span class="app-rank">5</span>
+                        <span class="app-name">Promise(循环贷)</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">16,418</span>
+                        <span class="app-stat-delta down">▼ 1,835</span>
+                        <span class="app-stat-delta flat">-10.1%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>栏目未披露（待 App Store / 应用内核算）</div>
+                </div>
+
+                <div class="app-card" data-app="มีมีแคช">
+                    <div class="app-card-header">
+                        <span class="app-rank">6</span>
+                        <span class="app-name">มีมีแคช (Mimi Cash)</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">16,090</span>
+                        <span class="app-stat-delta down">▼ 1,055</span>
+                        <span class="app-stat-delta flat">-6.2%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>栏目未披露（待 App Store / 应用内核算）</div>
+                </div>
+
+                <div class="app-card" data-app="ลูนาแคช">
+                    <div class="app-card-header">
+                        <span class="app-rank">7</span>
+                        <span class="app-name">ลูนาแคช : คู่มือกู้กยุมาวย (Luna Cash)</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">15,571</span>
+                        <span class="app-stat-delta down">▼ 3,002</span>
+                        <span class="app-stat-delta flat">-16.2%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>借贷费 1,800-3,000 / 7天（约 67% 周期利率） · 7 天</div>
+                </div>
+
+                <div class="app-card" data-app="金格方">
+                    <div class="app-card-header">
+                        <span class="app-rank">8</span>
+                        <span class="app-name">金格方</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">15,266</span>
+                        <span class="app-stat-delta down">▼ 1,268</span>
+                        <span class="app-stat-delta flat">-7.7%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>费率/广告不符 · 含数千铢"服务费购买费"</div>
+                </div>
+
+                <div class="app-card" data-app="SmartCash">
+                    <div class="app-card-header">
+                        <span class="app-rank">10</span>
+                        <span class="app-name">SmartCash</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">15,265</span>
+                        <span class="app-stat-delta down">▼ 3,385</span>
+                        <span class="app-stat-delta flat">-18.2%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>借 1,000 收 588.27 baht / 7天（≈58.8% / 7天） · 最高 THB 1,000 · 7 天</div>
+                </div>
+
+                <div class="app-card" data-app="Good Money">
+                    <div class="app-card-header">
+                        <span class="app-rank">10</span>
+                        <span class="app-name">Good Money</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">14,416</span>
+                        <span class="app-stat-delta down">▼ 2,996</span>
+                        <span class="app-stat-delta flat">-17.2%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>最高 THB 50,000（栏目未披露完整费率结构）</div>
+                </div>
+
+                <div class="app-card" data-app="FlyingMoney">
+                    <div class="app-card-header">
+                        <span class="app-rank">11</span>
+                        <span class="app-name">FlyingMoney</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">13,176</span>
+                        <span class="app-stat-delta up">▲ 943</span>
+                        <span class="app-stat-delta flat">+7.7%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>借 3,600 实得 2,520（前置扣 30%） · 最低 THB 2,520 · 15 天</div>
+                </div>
+
+                <div class="app-card" data-app="siamr">
+                    <div class="app-card-header">
+                        <span class="app-rank">12</span>
+                        <span class="app-name">siamr</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">12,927</span>
+                        <span class="app-stat-delta down">▼ 5,566</span>
+                        <span class="app-stat-delta flat">-30.1%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>标注"利率极高"，栏目未披露完整结构</div>
+                </div>
+
+                <div class="app-card" data-app="Loan Hub">
+                    <div class="app-card-header">
+                        <span class="app-rank">13</span>
+                        <span class="app-name">Loan Hub</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">12,829</span>
+                        <span class="app-stat-delta up">▲ 345</span>
+                        <span class="app-stat-delta flat">+2.8%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>日息 100 泰铢/天（例：借 1,300 一周还 2,000） · 最高 THB 20,000-50,000 · 6 天</div>
+                </div>
+
+                <div class="app-card" data-app="EASY">
+                    <div class="app-card-header">
+                        <span class="app-rank">14</span>
+                        <span class="app-name">EASY</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">12,514</span>
+                        <span class="app-stat-delta down">▼ 309</span>
+                        <span class="app-stat-delta flat">-2.4%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>月息约 30%（借 15,000 还 24,000 推算） · 最高 THB 15,000 · 超过 3 个月</div>
+                </div>
+
+                <div class="app-card" data-app="Thong การเงิน">
+                    <div class="app-card-header">
+                        <span class="app-rank">15</span>
+                        <span class="app-name">Thong การเงิน (Thong Finance)</span>
+                    </div>
+                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
+                    <div class="app-stats">
+                        <span class="app-stat-num">12,478</span>
+                        <span class="app-stat-delta up">▲ 6,359</span>
+                        <span class="app-stat-delta flat">+103.9%</span>
+                        <span class="app-pulse" title="需主动核查"></span>
+                    </div>
+                    <div class="app-fee"><b>费率：</b>栏目未披露（本周新增暴涨 103.9%，重点观察）</div>
+                </div>
+
+            </div>
         </div>
-        <div class="stats-grid" id="app-stats">
-            <div class="stat-card warn-orange"> <div class="number stat-total">48</div> <div class="label">监控 APP</div> </div>
-            <div class="stat-card high">  <div class="number stat-high">21</div>  <div class="label">紧急-高</div> </div>
-            <div class="stat-card medium"><div class="number stat-medium">20</div> <div class="label">紧急-中</div> </div>
-            <div class="stat-card low">   <div class="number stat-low">6</div>  <div class="label">紧急-低</div> </div>
-            <div class="stat-card warn-orange"> <div class="number stat-complaint">4</div><div class="label">投诉信号</div> </div>
-            <div class="stat-card warn">  <div class="number stat-unverified">33</div><div class="label">⚠ 未交叉认证</div> </div>
+<!-- RANKING:START -->
+<div class="ad-ranking-section" id="ad-ranking">
+  <div class="ad-ranking-title">
+    📊 泰国贷款 App 商店实测榜
+    <span style="display:inline-flex;align-items:center;gap:.3rem;margin-left:.4rem;padding:.12rem .5rem;border-radius:100px;background:#dcfce7;border:1px solid #bbf7d0;color:#166534;font-size:.62rem;font-weight:700;white-space:nowrap;vertical-align:middle;">✅ 官方商店快照 2026-12-18 10:26</span>
+  </div>
+  <div style="margin:0 0 .6rem;padding:.55rem .8rem;border-radius:10px;background:var(--bg-secondary);font-size:.72rem;line-height:1.7;color:var(--text-secondary)">
+    泰国 GP 在监控 <b>108</b> 个贷款 App · 在架 <b>81</b> / 下架 <b>27</b> · 30 日在架 78 → 81（+3）<br>
+    App Store 在监控 <b>44</b> 个 · 在架 <b>26</b> / 下架 <b>18</b> · 快照 2026-12-18 09:45
+  </div>
+  <div class="ranking-tabs">
+    <button class="ranking-tab active" onclick="switchRankingTab('gp')" id="tab-gp">
+      <span>🤖</span> Google Play（安卓） <span class="tab-badge">主战场</span>
+    </button>
+    <button class="ranking-tab" onclick="switchRankingTab('as')" id="tab-as">
+      <span>🍎</span> App Store（苹果） <span class="tab-badge">辅助参考</span>
+    </button>
+  </div>
+  <div class="ranking-panel active" id="panel-gp">
+    <div class="ranking-table-wrapper">
+      <table class="ranking-table ranking-table--gp">
+        <thead>
+          <tr>
+            <th>#</th><th>APP 名称</th><th>累计安装</th><th>评分</th><th>评价数</th><th>最近更新</th><th>敏感权限</th>
+          </tr>
+        </thead>
+        <tbody><tr> <td class="rank-cell top1">1</td> <td class="app-name-cell">⭐ ฟินนิกซ์: อนุมัติไวสุดใน 5 วิ</td> <td class="download-cell">10,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.80</td> <td style="font-variant-numeric:tabular-nums">50,801</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-03</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell top2">2</td> <td class="app-name-cell">MoneyThunder กู้เงินถูกกฎหมาย</td> <td class="download-cell">5,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.76</td> <td style="font-variant-numeric:tabular-nums">71,099</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-02</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell top3">3</td> <td class="app-name-cell">⭐ A money</td> <td class="download-cell">5,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.42</td> <td style="font-variant-numeric:tabular-nums">4,450</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-10</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 麦克风/相机/位置 +1</td> </tr><tr> <td class="rank-cell">4</td> <td class="app-name-cell">⭐ สินเชื่ออีซี่</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.36</td> <td style="font-variant-numeric:tabular-nums">14,625</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-07</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">5</td> <td class="app-name-cell">⭐ ยืมคล่อง - กู้เงินถูกกฎหมาย</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.72</td> <td style="font-variant-numeric:tabular-nums">12,253</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-14</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">6</td> <td class="app-name-cell">⭐ EASY สินเชื่อ-กู้เงินถูกกฎหมาย</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.30</td> <td style="font-variant-numeric:tabular-nums">11,315</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-06-15</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">7</td> <td class="app-name-cell">เงินบิน-สินเชื่อที่สะดวก</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.52</td> <td style="font-variant-numeric:tabular-nums">9,970</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-09-04</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 相机/手机/短信 +1</td> </tr><tr> <td class="rank-cell">8</td> <td class="app-name-cell">⭐ กู้เงินง่าย ๆ-เงินด่วน รู้ผลไว</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.52</td> <td style="font-variant-numeric:tabular-nums">9,739</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-08-08</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 相机/手机/短信 +1</td> </tr><tr> <td class="rank-cell">9</td> <td class="app-name-cell">⭐ ไทยแนนซ์</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.75</td> <td style="font-variant-numeric:tabular-nums">9,273</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-27</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">10</td> <td class="app-name-cell">⭐ PROMISE สินเชื่อส่วนบุคคล</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.83</td> <td style="font-variant-numeric:tabular-nums">5,774</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-06</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">11</td> <td class="app-name-cell">ติดใจ โดย เงินติดล้อ</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.61</td> <td style="font-variant-numeric:tabular-nums">5,439</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-10-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">3 项 · 相机/位置/Wi-Fi 网络连接信息</td> </tr><tr> <td class="rank-cell">12</td> <td class="app-name-cell">แรบบิท แคช</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">3.08</td> <td style="font-variant-numeric:tabular-nums">3,787</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">13</td> <td class="app-name-cell">CardX</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">3.95</td> <td style="font-variant-numeric:tabular-nums">2,049</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-10</td> <td style="font-size:.7rem;color:var(--text-secondary)">7 项 · 手机/存储/相机 +4</td> </tr><tr> <td class="rank-cell">14</td> <td class="app-name-cell">Good Money by GSB</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.15</td> <td style="font-variant-numeric:tabular-nums">1,636</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-05</td> <td style="font-size:.7rem;color:var(--text-secondary)">7 项 · 手机/存储/相机 +4</td> </tr><tr> <td class="rank-cell">15</td> <td class="app-name-cell">⭐ อุ่นใจแคช: กู้เงินถูกกฎหมาย</td> <td class="download-cell">500,000+</td> <td style="font-variant-numeric:tabular-nums">4.55</td> <td style="font-variant-numeric:tabular-nums">4,536</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="ranking-panel" id="panel-as">
+    <div class="ranking-table-wrapper">
+      <table class="ranking-table ranking-table--as">
+        <thead>
+          <tr>
+            <th>#</th><th>APP 名称</th><th>评分</th><th>评价数</th><th>最近更新</th><th>开发者</th>
+          </tr>
+        </thead>
+        <tbody><tr> <td class="rank-cell top1">1</td> <td class="app-name-cell">⭐ ฟินนิกซ์: อนุมัติไวสุดใน 5 วิ</td> <td style="font-variant-numeric:tabular-nums">4.82</td> <td style="font-variant-numeric:tabular-nums">175,746</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-03</td> <td class="company-cell">MONIX Company Limited.</td> </tr><tr> <td class="rank-cell top2">2</td> <td class="app-name-cell">MoneyThunder กู้เงินถูกกฎหมาย</td> <td style="font-variant-numeric:tabular-nums">4.72</td> <td style="font-variant-numeric:tabular-nums">70,439</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-08</td> <td class="company-cell">ABACUS DIGITAL COMPANY LIM…</td> </tr><tr> <td class="rank-cell top3">3</td> <td class="app-name-cell">Wing สินเชื่อสะดวกสบาย</td> <td style="font-variant-numeric:tabular-nums">4.58</td> <td style="font-variant-numeric:tabular-nums">56,191</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-04</td> <td class="company-cell">yocash</td> </tr><tr> <td class="rank-cell">4</td> <td class="app-name-cell">⭐ PROMISE สินเชื่อส่วนบุคคล</td> <td style="font-variant-numeric:tabular-nums">4.84</td> <td style="font-variant-numeric:tabular-nums">54,993</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-11</td> <td class="company-cell">Promise Thailand</td> </tr><tr> <td class="rank-cell">5</td> <td class="app-name-cell">⭐ EASYสินเชื่อ</td> <td style="font-variant-numeric:tabular-nums">4.64</td> <td style="font-variant-numeric:tabular-nums">42,389</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-07</td> <td class="company-cell">NICE PICO COMPANY LIMITED</td> </tr><tr> <td class="rank-cell">6</td> <td class="app-name-cell">เงินมั่นใจ-สินเชื่อที่ปลอดภัย</td> <td style="font-variant-numeric:tabular-nums">4.66</td> <td style="font-variant-numeric:tabular-nums">22,888</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-09</td> <td class="company-cell">AEKNAKORNPICO COMPANY LIMI…</td> </tr><tr> <td class="rank-cell">7</td> <td class="app-name-cell">PAYPAYA กู้เงินถูกกฎหมาย</td> <td style="font-variant-numeric:tabular-nums">4.74</td> <td style="font-variant-numeric:tabular-nums">12,391</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-01</td> <td class="company-cell">Akulaku X Company Limited</td> </tr><tr> <td class="rank-cell">8</td> <td class="app-name-cell">Wealth สินเชื่ออัจฉริยะ</td> <td style="font-variant-numeric:tabular-nums">4.57</td> <td style="font-variant-numeric:tabular-nums">5,666</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-06-29</td> <td class="company-cell">SIWAWET 2018 LIMITED PARTN…</td> </tr><tr> <td class="rank-cell">9</td> <td class="app-name-cell">คล่องมือ</td> <td style="font-variant-numeric:tabular-nums">4.84</td> <td style="font-variant-numeric:tabular-nums">4,758</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-04</td> <td class="company-cell">RAINBOW PICO COMPANY LIMIT…</td> </tr><tr> <td class="rank-cell">10</td> <td class="app-name-cell">มินิแคช (MiniCash)</td> <td style="font-variant-numeric:tabular-nums">4.73</td> <td style="font-variant-numeric:tabular-nums">4,100</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-06</td> <td class="company-cell">SONGPHINONG PICO SPEEDY CA…</td> </tr><tr> <td class="rank-cell">11</td> <td class="app-name-cell">TrustBaht</td> <td style="font-variant-numeric:tabular-nums">4.69</td> <td style="font-variant-numeric:tabular-nums">4,093</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-04</td> <td class="company-cell">AEKPICO LEASING COMPANY LI…</td> </tr><tr> <td class="rank-cell">12</td> <td class="app-name-cell">แรบบิท แคช</td> <td style="font-variant-numeric:tabular-nums">2.64</td> <td style="font-variant-numeric:tabular-nums">2,221</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-02</td> <td class="company-cell">Rabbit Cash Co., Ltd.</td> </tr><tr> <td class="rank-cell">13</td> <td class="app-name-cell">CardX</td> <td style="font-variant-numeric:tabular-nums">2.62</td> <td style="font-variant-numeric:tabular-nums">1,999</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-17</td> <td class="company-cell">CARD X COMPANY LIMITED</td> </tr><tr> <td class="rank-cell">14</td> <td class="app-name-cell">Siam DL</td> <td style="font-variant-numeric:tabular-nums">4.05</td> <td style="font-variant-numeric:tabular-nums">1,198</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-10</td> <td class="company-cell">Siam Digital Lending Co Lt…</td> </tr><tr> <td class="rank-cell">15</td> <td class="app-name-cell">finfin-money</td> <td style="font-variant-numeric:tabular-nums">2.70</td> <td style="font-variant-numeric:tabular-nums">916</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-09-25</td> <td class="company-cell">Fin Tanjai Group Co., Ltd.</td> </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div style="margin:.7rem 0 0;padding:.7rem .85rem;border-radius:10px;background:#f0f9ff;border:1px solid #bae6fd;color:#075985;font-size:.72rem;line-height:1.75">
+    <b>口径：</b>数据源 <a href='https://97lejian.com/#monitor' target='_blank' rel='noopener' style='color:inherit;text-decoration:underline'>97lejian.com 开放数据</a>（Google Play / App Store 官方商店逐包快照）。GP 榜按<b>累计安装量</b>降序、同量按评价数降序取在架 Top 15；AS 榜按<b>评价数</b>降序取在架 Top 15（App Store 不公开安装量）。⭐ = 原 15 家关注名单。<br>⚠️ 原榜的「投放活跃度 / 7 日趋势 / 商店排名」依赖 SimilarWeb、Appfigures、icharts 等第三方估算，接口已失效且不可复核，本轮<b>不再展示</b>，改用官方商店可核验字段（安装量 / 评分 / 评价数 / 更新日期 / 敏感权限）。<br>⭐ 关注名单中未进 GP Top15：SmartCash（在架 · 安装 50万+）、ยืมสบาย（在架 · 安装 50万+）、โปรมันนี่（已下架 · 安装 10万+）、Cashai（在架 · 安装 10万+）<br>❓ 97lejian 泰国库（GP+AS）未收录：UCHOOSE、สินเชื่อแพสชั่น
+  </div>
+</div>
+<!-- RANKING:END -->
+<div class="app-expansion-list">
+            <b>🔭 扩展监控列表（AI 推荐，待核投放量排名）：</b>
+            以下 APP 暂未进入本周 TOP15，但属于泰国借贷市场监管重点关注对象（出海现金贷 / 灰产 / 高费率短期限），建议纳入下一周期监控。
+            每月校验后重新评估进出（月度校验 2026-11-01 更新）：
+            <ul>
+                <li><b>แคปโอกันด่วน</b> · CAPITAL OK COMPANY LIMITED · AS Finance Top40之外 · 本月跌出核心位次，转入扩展监控观察是否回调</li>
+                <li><b>UFUND</b> · UFUN CAPITAL COMPANY LIMITED · AS Finance #41 · 运营主体已由THUNDER FINFIN更名，仍处AS TOP15跟踪</li>
+                <li><b>Good Money by GSB</b> · MoneyDD · AS Finance #29 · GSB旗下数字银行APP，含贷款模块，排名上行</li>
+                <li><b>วีซี เงินสด (VC Cash)</b> · VC WEALTH COMPANY LIMITED · AS Finance #51 · 低排名需观察</li>
+                <li><b>SAM PLUS</b> · SUKHUMVIT ASSET MANAGEMENT · AS Finance #28-100波动 · 位次不稳定，持续观察</li>
+                <li><b>Kredivo</b> · บริษัท เครดีโว่ (ไทยแลนด์) จำกัด · AS Finance #36-48 · 印尼出海BNPL，双市场布局</li>
+                <li><b>KashKade</b> · SARAVANA · AS #39 · 新进入扩展（icharts 10/17）</li>
+                <li><b>Siam DL</b> · Siam Digital Lending · AS #42 · 新进入扩展（icharts 10/17）</li>
+                <li><b>สมหวัง เงินสั่งได้</b> · Tisco集团 · GP #9-10 / AS #90 · 投放上升（10/18 campaign），GP端新晋</li>
+                <li><b>闪电借款 (Lightning Loan)</b> · 中国出海类，常出现在泰国 App Store 财务榜</li>
+                <li><b>Cashbus / 现金巴士</b> · 海外品牌 Cashbus，曼谷常驻；近期菲律宾 SEC/印尼 OJK 执法高发</li>
+                <li><b>U-Borrow / 优借</b> · 此前在泰国常见"1,000 → 1,500 / 7 天"模式，需观察是否仍活跃</li>
+                <li><b>Kash-Kash / คาช-คาช</b> · 泰语社交平台高曝光的现金贷品牌</li>
+                <li><b>DuoPay / Cashnow</b> · 中国出海系，与 Pico Finance 灰色模式相似</li>
+                <li><b>Now Loan / DaFi (泰文名)</b> · 投放策略激进，TikTok 广告密度高</li>
+                <li><b>TrueMoney / Paotang (BNPL 模块)</b> · 持牌但 BNPL 模块需重点观察费率披露</li>
+            </ul>
         </div>
-        <a class="jump-to-ranking" href="#ad-ranking" onclick="event.preventDefault(); document.getElementById('ad-ranking').scrollIntoView({behavior:'smooth', block:'start'})">
-            <span class="jump-icon">📊</span>
-            <span class="jump-text">泰国贷款 App 商店实测榜</span>
-            <span class="jump-hint">点击跳转 ↓</span>
-        </a>
-        <div class="filters" id="app-filters">
+<div class="filters" id="app-filters">
             <div class="filters-header" onclick="this.parentElement.classList.toggle('expanded')"><span>🔧 筛选器</span><span class="arrow">▼</span></div>
             <div class="filters-body">
             <div class="filter-row">
@@ -6532,12 +6818,12 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             </div>
             </div>
         </div>
-        <div class="timeline app-timeline" data-app-timeline>
+<div class="timeline app-timeline collapsed" data-app-timeline>
             <div class="collapsible-header" onclick="var c=this.nextElementSibling;c.classList.toggle('collapsed');this.querySelector('.collapsible-toggle').textContent=c.classList.contains('collapsed')?'展开':'收拢'">
                 <span>🕐 APP监控时间轴</span>
                 <button class="collapsible-toggle" onclick="event.stopPropagation();var c=this.closest('.collapsible-header').nextElementSibling;c.classList.toggle('collapsed');this.textContent=c.classList.contains('collapsed')?'展开':'收拢'">展开</button>
             </div>
-            <div class="collapsible-content">
+            <div class="collapsible-content collapsed">
             <!-- ===== 2026-08 监控周期 ===== -->
                         <div class="month-section" data-month="2026-12"><div class="month-title">2026年12月 信号 (6 条)</div>
 <div class="policy-item" data-source-links='[{"label": "Index Next Thailand - Promise Thailand and Lukthung Network Target Factory Workers（12/14，11/20 于 Samut Prakan 工厂区办 Promise Pa Muan 路演）", "url": "https://iconnexthailand.com/en/business-en/promise-lukthung-network-factory-workers-roadshow-2026-en/"}, {"label": "The News Matters - สินเชื่อพรอมิส ร่วมกับ ลูกทุ่งเน็ตเวิร์ก จัดมินิคอนเสิร์ตพรอมิสพาม่วน（12/12 18:12）", "url": "https://www.thenewsmatters.com/post/promise-thailand-lukthung-network-mini-concert-2026"}]' data-app='PROMISE' data-category='经营主体异动' data-region='TH' data-urgency='低' data-status='已实施' data-verified='verified' data-date='2026-12-14'>
@@ -7158,327 +7444,22 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
             <strong>🔔 本次更新 (2026-08-27 19:00 自动扫描 + 20:00 用户反馈后补扫)：</strong>
             APP 模块本次 <strong>新增 3 条经营主体异动信号</strong>：① <strong>SCBX 集团 8/26 董事会批准中期派息 + 亚洲银行家三奖 + H1 Gen2 贷款组合 1,700 亿泰铢</strong>（影响 MoneyThunder / FINNIX，verified）；② <strong>AEON THAI 母公司 AEON 出售泰国 30 家 MaxValu 超市但保留消费金融</strong>（verified，紧急-中）；③ <strong>FINNIX/MONIX 8/10 推出 "Money Fighters" 财商学习平台</strong>（单源，unverified）。narku TH 投放榜单仍为 2026-08-10（连续 17 天未更新），因此无新增纯榜单异动；本次补扫重点覆盖 Top20 APP 对应公司/开发者/母公司新闻与异动。8 月信号由 8 条增至 11 条；基础档案维持 20 条；stat-total/high/medium/low/complaint/unverified 更新为 20/6/11/5/3/19。<strong>提示：CLICX 8/21 重启事件已在 TH 模块 [市场标杆] 标签下收录</strong>（BoT 模型监管与风险评估高级总监 Suchot Piamchol 公开证实 CLICX 与监管沟通后加强筛查），APP 模块若未来出现新 CLICX 客户投诉或社媒爆点可单列入此 tab。
             <strong>标签说明：</strong>客户投诉 / 社媒讨论 / 监管政策 / 风险预警 / 基础档案 / 经营主体异动 — 六大信号维度；其中「经营主体异动」条目暂归入「社媒讨论」或「风险预警」data-categories，标题以 [经营主体异动] 前缀标识，便于在搜索框中检索。⚠ 未交叉认证 = 来源仅投放量榜单或单一页面，需补充 3 源独立交叉验证；✅ 3源交叉验证 = 至少 3 个独立/权威来源（BoT / OCPB / Pantip / 行业头部媒体 / 上市公司公告等）确认。<br>
-            自动化更新每日 09:30 / 19:00 (GMT+8)；信号条目按"新 → 旧"排序，可切换"紧急程度"由高到低展开。
+            自动化更新每日 09:00 (GMT+8)；信号条目按"新 → 旧"排序，可切换"紧急程度"由高到低展开。
         </div>
             </div><!-- end collapsible-content -->
         </div>
+
+
+
+
+
+
+
+
+
+
     </div>
 </div>
-
-        <!-- APP 概况：15 张投放量榜单卡片 -->
-        <div class="app-overview">
-            <div class="app-overview-title">
-                <span class="collapsible-header" onclick="var c=this.parentElement.nextElementSibling;c.classList.toggle('collapsed');this.parentElement.querySelector('.collapsible-toggle').textContent=c.classList.contains('collapsed')?'展开':'收拢'">
-                    📱 头部借贷 APP 概况
-                    <small>来源：可靠渠道投放量榜单；每日更新素材/广告创意数；另有 5 家 GP 异动 App 已补充建档</small>
-                </span>
-                <button class="collapsible-toggle" onclick="var c=this.parentElement.nextElementSibling;c.classList.toggle('collapsed');this.textContent=c.classList.contains('collapsed')?'展开':'收拢'">展开</button>
-            </div>
-            <div class="app-grid collapsible-content">
-
-                <div class="app-card" data-app="ไทยแบงค์">
-                    <div class="app-card-header">
-                        <span class="app-rank top1">1</span>
-                        <span class="app-name">ไทยแบงค์</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">32,727</span>
-                        <span class="app-stat-delta down">▼ 1,912</span>
-                        <span class="app-stat-delta flat">-5.5%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>第1期还款95%含套餐费53% · 借1,700还2,890 (1.2x-1.8x) · 最高THB 2,100 · 2期</div>
-                </div>
-
-                <div class="app-card" data-app="ALPHABYTE">
-                    <div class="app-card-header">
-                        <span class="app-rank top2">2</span>
-                        <span class="app-name">ALPHABYTE</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">25,957</span>
-                        <span class="app-stat-delta up">▲ 562</span>
-                        <span class="app-stat-delta flat">+2.2%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>含隐藏服务费 + E-new 费用 · 最低/最高 THB 5,000 · 90-180 天</div>
-                </div>
-
-                <div class="app-card" data-app="FINNIX-循环贷">
-                    <div class="app-card-header">
-                        <span class="app-rank top3">3</span>
-                        <span class="app-name">FINNIX-循环贷</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">18,468</span>
-                        <span class="app-stat-delta up">▲ 2,407</span>
-                        <span class="app-stat-delta flat">+15.0%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>栏目未披露（待 App Store / 应用内核算）</div>
-                </div>
-
-                <div class="app-card" data-app="Pico Link">
-                    <div class="app-card-header">
-                        <span class="app-rank">4</span>
-                        <span class="app-name">Pico Link</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">17,706</span>
-                        <span class="app-stat-delta down">▼ 3,508</span>
-                        <span class="app-stat-delta flat">-16.5%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>借 1,000 还 1,600，每 14 天（约 60% 周期利率） · 最低 THB 1,000</div>
-                </div>
-
-                <div class="app-card" data-app="Promise(循环贷)">
-                    <div class="app-card-header">
-                        <span class="app-rank">5</span>
-                        <span class="app-name">Promise(循环贷)</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">16,418</span>
-                        <span class="app-stat-delta down">▼ 1,835</span>
-                        <span class="app-stat-delta flat">-10.1%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>栏目未披露（待 App Store / 应用内核算）</div>
-                </div>
-
-                <div class="app-card" data-app="มีมีแคช">
-                    <div class="app-card-header">
-                        <span class="app-rank">6</span>
-                        <span class="app-name">มีมีแคช (Mimi Cash)</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">16,090</span>
-                        <span class="app-stat-delta down">▼ 1,055</span>
-                        <span class="app-stat-delta flat">-6.2%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>栏目未披露（待 App Store / 应用内核算）</div>
-                </div>
-
-                <div class="app-card" data-app="ลูนาแคช">
-                    <div class="app-card-header">
-                        <span class="app-rank">7</span>
-                        <span class="app-name">ลูนาแคช : คู่มือกู้กยุมาวย (Luna Cash)</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">15,571</span>
-                        <span class="app-stat-delta down">▼ 3,002</span>
-                        <span class="app-stat-delta flat">-16.2%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>借贷费 1,800-3,000 / 7天（约 67% 周期利率） · 7 天</div>
-                </div>
-
-                <div class="app-card" data-app="金格方">
-                    <div class="app-card-header">
-                        <span class="app-rank">8</span>
-                        <span class="app-name">金格方</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">15,266</span>
-                        <span class="app-stat-delta down">▼ 1,268</span>
-                        <span class="app-stat-delta flat">-7.7%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>费率/广告不符 · 含数千铢"服务费购买费"</div>
-                </div>
-
-                <div class="app-card" data-app="SmartCash">
-                    <div class="app-card-header">
-                        <span class="app-rank">10</span>
-                        <span class="app-name">SmartCash</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">15,265</span>
-                        <span class="app-stat-delta down">▼ 3,385</span>
-                        <span class="app-stat-delta flat">-18.2%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>借 1,000 收 588.27 baht / 7天（≈58.8% / 7天） · 最高 THB 1,000 · 7 天</div>
-                </div>
-
-                <div class="app-card" data-app="Good Money">
-                    <div class="app-card-header">
-                        <span class="app-rank">10</span>
-                        <span class="app-name">Good Money</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">14,416</span>
-                        <span class="app-stat-delta down">▼ 2,996</span>
-                        <span class="app-stat-delta flat">-17.2%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>最高 THB 50,000（栏目未披露完整费率结构）</div>
-                </div>
-
-                <div class="app-card" data-app="FlyingMoney">
-                    <div class="app-card-header">
-                        <span class="app-rank">11</span>
-                        <span class="app-name">FlyingMoney</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">13,176</span>
-                        <span class="app-stat-delta up">▲ 943</span>
-                        <span class="app-stat-delta flat">+7.7%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>借 3,600 实得 2,520（前置扣 30%） · 最低 THB 2,520 · 15 天</div>
-                </div>
-
-                <div class="app-card" data-app="siamr">
-                    <div class="app-card-header">
-                        <span class="app-rank">12</span>
-                        <span class="app-name">siamr</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">12,927</span>
-                        <span class="app-stat-delta down">▼ 5,566</span>
-                        <span class="app-stat-delta flat">-30.1%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>标注"利率极高"，栏目未披露完整结构</div>
-                </div>
-
-                <div class="app-card" data-app="Loan Hub">
-                    <div class="app-card-header">
-                        <span class="app-rank">13</span>
-                        <span class="app-name">Loan Hub</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">12,829</span>
-                        <span class="app-stat-delta up">▲ 345</span>
-                        <span class="app-stat-delta flat">+2.8%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>日息 100 泰铢/天（例：借 1,300 一周还 2,000） · 最高 THB 20,000-50,000 · 6 天</div>
-                </div>
-
-                <div class="app-card" data-app="EASY">
-                    <div class="app-card-header">
-                        <span class="app-rank">14</span>
-                        <span class="app-name">EASY</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">12,514</span>
-                        <span class="app-stat-delta down">▼ 309</span>
-                        <span class="app-stat-delta flat">-2.4%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>月息约 30%（借 15,000 还 24,000 推算） · 最高 THB 15,000 · 超过 3 个月</div>
-                </div>
-
-                <div class="app-card" data-app="Thong การเงิน">
-                    <div class="app-card-header">
-                        <span class="app-rank">15</span>
-                        <span class="app-name">Thong การเงิน (Thong Finance)</span>
-                    </div>
-                    <div class="app-meta"><b>公司：</b>运营商未公开 / 待核</div>
-                    <div class="app-stats">
-                        <span class="app-stat-num">12,478</span>
-                        <span class="app-stat-delta up">▲ 6,359</span>
-                        <span class="app-stat-delta flat">+103.9%</span>
-                        <span class="app-pulse" title="需主动核查"></span>
-                    </div>
-                    <div class="app-fee"><b>费率：</b>栏目未披露（本周新增暴涨 103.9%，重点观察）</div>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- RANKING:START -->
-<div class="ad-ranking-section" id="ad-ranking">
-  <div class="ad-ranking-title">
-    📊 泰国贷款 App 商店实测榜
-    <span style="display:inline-flex;align-items:center;gap:.3rem;margin-left:.4rem;padding:.12rem .5rem;border-radius:100px;background:#dcfce7;border:1px solid #bbf7d0;color:#166534;font-size:.62rem;font-weight:700;white-space:nowrap;vertical-align:middle;">✅ 官方商店快照 2026-12-18 10:26</span>
-  </div>
-  <div style="margin:0 0 .6rem;padding:.55rem .8rem;border-radius:10px;background:var(--bg-secondary);font-size:.72rem;line-height:1.7;color:var(--text-secondary)">
-    泰国 GP 在监控 <b>108</b> 个贷款 App · 在架 <b>81</b> / 下架 <b>27</b> · 30 日在架 78 → 81（+3）<br>
-    App Store 在监控 <b>44</b> 个 · 在架 <b>26</b> / 下架 <b>18</b> · 快照 2026-12-18 09:45
-  </div>
-  <div class="ranking-tabs">
-    <button class="ranking-tab active" onclick="switchRankingTab('gp')" id="tab-gp">
-      <span>🤖</span> Google Play（安卓） <span class="tab-badge">主战场</span>
-    </button>
-    <button class="ranking-tab" onclick="switchRankingTab('as')" id="tab-as">
-      <span>🍎</span> App Store（苹果） <span class="tab-badge">辅助参考</span>
-    </button>
-  </div>
-  <div class="ranking-panel active" id="panel-gp">
-    <div class="ranking-table-wrapper">
-      <table class="ranking-table ranking-table--gp">
-        <thead>
-          <tr>
-            <th>#</th><th>APP 名称</th><th>累计安装</th><th>评分</th><th>评价数</th><th>最近更新</th><th>敏感权限</th>
-          </tr>
-        </thead>
-        <tbody><tr> <td class="rank-cell top1">1</td> <td class="app-name-cell">⭐ ฟินนิกซ์: อนุมัติไวสุดใน 5 วิ</td> <td class="download-cell">10,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.80</td> <td style="font-variant-numeric:tabular-nums">50,801</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-03</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell top2">2</td> <td class="app-name-cell">MoneyThunder กู้เงินถูกกฎหมาย</td> <td class="download-cell">5,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.76</td> <td style="font-variant-numeric:tabular-nums">71,099</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-02</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell top3">3</td> <td class="app-name-cell">⭐ A money</td> <td class="download-cell">5,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.42</td> <td style="font-variant-numeric:tabular-nums">4,450</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-10</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 麦克风/相机/位置 +1</td> </tr><tr> <td class="rank-cell">4</td> <td class="app-name-cell">⭐ สินเชื่ออีซี่</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.36</td> <td style="font-variant-numeric:tabular-nums">14,625</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-07</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">5</td> <td class="app-name-cell">⭐ ยืมคล่อง - กู้เงินถูกกฎหมาย</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.72</td> <td style="font-variant-numeric:tabular-nums">12,253</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-14</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">6</td> <td class="app-name-cell">⭐ EASY สินเชื่อ-กู้เงินถูกกฎหมาย</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.30</td> <td style="font-variant-numeric:tabular-nums">11,315</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-06-15</td> <td style="font-size:.7rem;color:var(--text-secondary)">5 项 · 手机/相机/位置 +2</td> </tr><tr> <td class="rank-cell">7</td> <td class="app-name-cell">เงินบิน-สินเชื่อที่สะดวก</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.52</td> <td style="font-variant-numeric:tabular-nums">9,970</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-09-04</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 相机/手机/短信 +1</td> </tr><tr> <td class="rank-cell">8</td> <td class="app-name-cell">⭐ กู้เงินง่าย ๆ-เงินด่วน รู้ผลไว</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.52</td> <td style="font-variant-numeric:tabular-nums">9,739</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-08-08</td> <td style="font-size:.7rem;color:var(--text-secondary)">4 项 · 相机/手机/短信 +1</td> </tr><tr> <td class="rank-cell">9</td> <td class="app-name-cell">⭐ ไทยแนนซ์</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.75</td> <td style="font-variant-numeric:tabular-nums">9,273</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-27</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">10</td> <td class="app-name-cell">⭐ PROMISE สินเชื่อส่วนบุคคล</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.83</td> <td style="font-variant-numeric:tabular-nums">5,774</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-06</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">11</td> <td class="app-name-cell">ติดใจ โดย เงินติดล้อ</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.61</td> <td style="font-variant-numeric:tabular-nums">5,439</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-10-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">3 项 · 相机/位置/Wi-Fi 网络连接信息</td> </tr><tr> <td class="rank-cell">12</td> <td class="app-name-cell">แรบบิท แคช</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">3.08</td> <td style="font-variant-numeric:tabular-nums">3,787</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr><tr> <td class="rank-cell">13</td> <td class="app-name-cell">CardX</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">3.95</td> <td style="font-variant-numeric:tabular-nums">2,049</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-10</td> <td style="font-size:.7rem;color:var(--text-secondary)">7 项 · 手机/存储/相机 +4</td> </tr><tr> <td class="rank-cell">14</td> <td class="app-name-cell">Good Money by GSB</td> <td class="download-cell">1,000,000+</td> <td style="font-variant-numeric:tabular-nums">4.15</td> <td style="font-variant-numeric:tabular-nums">1,636</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-05</td> <td style="font-size:.7rem;color:var(--text-secondary)">7 项 · 手机/存储/相机 +4</td> </tr><tr> <td class="rank-cell">15</td> <td class="app-name-cell">⭐ อุ่นใจแคช: กู้เงินถูกกฎหมาย</td> <td class="download-cell">500,000+</td> <td style="font-variant-numeric:tabular-nums">4.55</td> <td style="font-variant-numeric:tabular-nums">4,536</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-26</td> <td style="font-size:.7rem;color:var(--text-secondary)">6 项 · 手机/相机/位置 +3</td> </tr></tbody>
-      </table>
-    </div>
-  </div>
-  <div class="ranking-panel" id="panel-as">
-    <div class="ranking-table-wrapper">
-      <table class="ranking-table ranking-table--as">
-        <thead>
-          <tr>
-            <th>#</th><th>APP 名称</th><th>评分</th><th>评价数</th><th>最近更新</th><th>开发者</th>
-          </tr>
-        </thead>
-        <tbody><tr> <td class="rank-cell top1">1</td> <td class="app-name-cell">⭐ ฟินนิกซ์: อนุมัติไวสุดใน 5 วิ</td> <td style="font-variant-numeric:tabular-nums">4.82</td> <td style="font-variant-numeric:tabular-nums">175,746</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-03</td> <td class="company-cell">MONIX Company Limited.</td> </tr><tr> <td class="rank-cell top2">2</td> <td class="app-name-cell">MoneyThunder กู้เงินถูกกฎหมาย</td> <td style="font-variant-numeric:tabular-nums">4.72</td> <td style="font-variant-numeric:tabular-nums">70,439</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-08</td> <td class="company-cell">ABACUS DIGITAL COMPANY LIM…</td> </tr><tr> <td class="rank-cell top3">3</td> <td class="app-name-cell">Wing สินเชื่อสะดวกสบาย</td> <td style="font-variant-numeric:tabular-nums">4.58</td> <td style="font-variant-numeric:tabular-nums">56,191</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-04</td> <td class="company-cell">yocash</td> </tr><tr> <td class="rank-cell">4</td> <td class="app-name-cell">⭐ PROMISE สินเชื่อส่วนบุคคล</td> <td style="font-variant-numeric:tabular-nums">4.84</td> <td style="font-variant-numeric:tabular-nums">54,993</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-11</td> <td class="company-cell">Promise Thailand</td> </tr><tr> <td class="rank-cell">5</td> <td class="app-name-cell">⭐ EASYสินเชื่อ</td> <td style="font-variant-numeric:tabular-nums">4.64</td> <td style="font-variant-numeric:tabular-nums">42,389</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-07</td> <td class="company-cell">NICE PICO COMPANY LIMITED</td> </tr><tr> <td class="rank-cell">6</td> <td class="app-name-cell">เงินมั่นใจ-สินเชื่อที่ปลอดภัย</td> <td style="font-variant-numeric:tabular-nums">4.66</td> <td style="font-variant-numeric:tabular-nums">22,888</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-09</td> <td class="company-cell">AEKNAKORNPICO COMPANY LIMI…</td> </tr><tr> <td class="rank-cell">7</td> <td class="app-name-cell">PAYPAYA กู้เงินถูกกฎหมาย</td> <td style="font-variant-numeric:tabular-nums">4.74</td> <td style="font-variant-numeric:tabular-nums">12,391</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-01</td> <td class="company-cell">Akulaku X Company Limited</td> </tr><tr> <td class="rank-cell">8</td> <td class="app-name-cell">Wealth สินเชื่ออัจฉริยะ</td> <td style="font-variant-numeric:tabular-nums">4.57</td> <td style="font-variant-numeric:tabular-nums">5,666</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-06-29</td> <td class="company-cell">SIWAWET 2018 LIMITED PARTN…</td> </tr><tr> <td class="rank-cell">9</td> <td class="app-name-cell">คล่องมือ</td> <td style="font-variant-numeric:tabular-nums">4.84</td> <td style="font-variant-numeric:tabular-nums">4,758</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-04</td> <td class="company-cell">RAINBOW PICO COMPANY LIMIT…</td> </tr><tr> <td class="rank-cell">10</td> <td class="app-name-cell">มินิแคช (MiniCash)</td> <td style="font-variant-numeric:tabular-nums">4.73</td> <td style="font-variant-numeric:tabular-nums">4,100</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-06</td> <td class="company-cell">SONGPHINONG PICO SPEEDY CA…</td> </tr><tr> <td class="rank-cell">11</td> <td class="app-name-cell">TrustBaht</td> <td style="font-variant-numeric:tabular-nums">4.69</td> <td style="font-variant-numeric:tabular-nums">4,093</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-04</td> <td class="company-cell">AEKPICO LEASING COMPANY LI…</td> </tr><tr> <td class="rank-cell">12</td> <td class="app-name-cell">แรบบิท แคช</td> <td style="font-variant-numeric:tabular-nums">2.64</td> <td style="font-variant-numeric:tabular-nums">2,221</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-02</td> <td class="company-cell">Rabbit Cash Co., Ltd.</td> </tr><tr> <td class="rank-cell">13</td> <td class="app-name-cell">CardX</td> <td style="font-variant-numeric:tabular-nums">2.62</td> <td style="font-variant-numeric:tabular-nums">1,999</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-12-17</td> <td class="company-cell">CARD X COMPANY LIMITED</td> </tr><tr> <td class="rank-cell">14</td> <td class="app-name-cell">Siam DL</td> <td style="font-variant-numeric:tabular-nums">4.05</td> <td style="font-variant-numeric:tabular-nums">1,198</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-11-10</td> <td class="company-cell">Siam Digital Lending Co Lt…</td> </tr><tr> <td class="rank-cell">15</td> <td class="app-name-cell">finfin-money</td> <td style="font-variant-numeric:tabular-nums">2.70</td> <td style="font-variant-numeric:tabular-nums">916</td> <td style="font-size:.72rem;color:var(--text-tertiary)">2026-09-25</td> <td class="company-cell">Fin Tanjai Group Co., Ltd.</td> </tr></tbody>
-      </table>
-    </div>
-  </div>
-  <div style="margin:.7rem 0 0;padding:.7rem .85rem;border-radius:10px;background:#f0f9ff;border:1px solid #bae6fd;color:#075985;font-size:.72rem;line-height:1.75">
-    <b>口径：</b>数据源 <a href='https://97lejian.com/#monitor' target='_blank' rel='noopener' style='color:inherit;text-decoration:underline'>97lejian.com 开放数据</a>（Google Play / App Store 官方商店逐包快照）。GP 榜按<b>累计安装量</b>降序、同量按评价数降序取在架 Top 15；AS 榜按<b>评价数</b>降序取在架 Top 15（App Store 不公开安装量）。⭐ = 原 15 家关注名单。<br>⚠️ 原榜的「投放活跃度 / 7 日趋势 / 商店排名」依赖 SimilarWeb、Appfigures、icharts 等第三方估算，接口已失效且不可复核，本轮<b>不再展示</b>，改用官方商店可核验字段（安装量 / 评分 / 评价数 / 更新日期 / 敏感权限）。<br>⭐ 关注名单中未进 GP Top15：SmartCash（在架 · 安装 50万+）、ยืมสบาย（在架 · 安装 50万+）、โปรมันนี่（已下架 · 安装 10万+）、Cashai（在架 · 安装 10万+）<br>❓ 97lejian 泰国库（GP+AS）未收录：UCHOOSE、สินเชื่อแพสชั่น
-  </div>
-</div>
-<!-- RANKING:END -->
-
-<!-- 扩展监控列表（AI 推荐） -->
-        <div class="app-expansion-list">
-            <b>🔭 扩展监控列表（AI 推荐，待核投放量排名）：</b>
-            以下 APP 暂未进入本周 TOP15，但属于泰国借贷市场监管重点关注对象（出海现金贷 / 灰产 / 高费率短期限），建议纳入下一周期监控。
-            每月校验后重新评估进出（月度校验 2026-11-01 更新）：
-            <ul>
-                <li><b>แคปโอกันด่วน</b> · CAPITAL OK COMPANY LIMITED · AS Finance Top40之外 · 本月跌出核心位次，转入扩展监控观察是否回调</li>
-                <li><b>UFUND</b> · UFUN CAPITAL COMPANY LIMITED · AS Finance #41 · 运营主体已由THUNDER FINFIN更名，仍处AS TOP15跟踪</li>
-                <li><b>Good Money by GSB</b> · MoneyDD · AS Finance #29 · GSB旗下数字银行APP，含贷款模块，排名上行</li>
-                <li><b>วีซี เงินสด (VC Cash)</b> · VC WEALTH COMPANY LIMITED · AS Finance #51 · 低排名需观察</li>
-                <li><b>SAM PLUS</b> · SUKHUMVIT ASSET MANAGEMENT · AS Finance #28-100波动 · 位次不稳定，持续观察</li>
-                <li><b>Kredivo</b> · บริษัท เครดีโว่ (ไทยแลนด์) จำกัด · AS Finance #36-48 · 印尼出海BNPL，双市场布局</li>
-                <li><b>KashKade</b> · SARAVANA · AS #39 · 新进入扩展（icharts 10/17）</li>
-                <li><b>Siam DL</b> · Siam Digital Lending · AS #42 · 新进入扩展（icharts 10/17）</li>
-                <li><b>สมหวัง เงินสั่งได้</b> · Tisco集团 · GP #9-10 / AS #90 · 投放上升（10/18 campaign），GP端新晋</li>
-                <li><b>闪电借款 (Lightning Loan)</b> · 中国出海类，常出现在泰国 App Store 财务榜</li>
-                <li><b>Cashbus / 现金巴士</b> · 海外品牌 Cashbus，曼谷常驻；近期菲律宾 SEC/印尼 OJK 执法高发</li>
-                <li><b>U-Borrow / 优借</b> · 此前在泰国常见"1,000 → 1,500 / 7 天"模式，需观察是否仍活跃</li>
-                <li><b>Kash-Kash / คาช-คาช</b> · 泰语社交平台高曝光的现金贷品牌</li>
-                <li><b>DuoPay / Cashnow</b> · 中国出海系，与 Pico Finance 灰色模式相似</li>
-                <li><b>Now Loan / DaFi (泰文名)</b> · 投放策略激进，TikTok 广告密度高</li>
-                <li><b>TrueMoney / Paotang (BNPL 模块)</b> · 持牌但 BNPL 模块需重点观察费率披露</li>
-            </ul>
-        </div>
-
-        <div class="timeline app-timeline" data-app-timeline>
-
 <!-- ============================================================ -->
 <!--  FLOATING BUTTONS + FEEDBACK MODAL (must be before script)  -->
 <!-- ============================================================ -->
@@ -7512,8 +7493,6 @@ body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
 </div>
 
 <!-- ============================================================ -->
-</div>
-
 
 <!-- Bottom Navigation -->
 <nav class="bottom-nav">
